@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Henrique Brisola — Arquiteto de Soluções | Dados, Cloud & Automação</title>
+  <meta
+    name="description"
+    content="Currículo de Henrique Brisola Almeida Fogaça — Arquiteto de Soluções especializado em Arquitetura e Infraestrutura de Dados, Databricks, Microsoft Azure, AWS, FinOps e DevOps."
+  />
+  <meta property="og:title" content="Henrique Brisola — Solutions Architect" />
+  <meta
+    property="og:description"
+    content="10+ anos em Arquitetura e Infraestrutura de Dados, Cloud (Azure & AWS), Databricks, FinOps, Terraform e DevOps."
+  />
+  <meta property="og:type" content="profile" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1120'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%232dd4bf' font-family='Inter,Arial,sans-serif' font-size='26' font-weight='700'%3EHB%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search).get("theme");
+      var t = (q === "light" || q === "dark") ? q : (localStorage.getItem("cv-theme") || "dark");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Top Controls: Language Switcher (PT / EN / DE) + Theme Toggle -->
+    <nav class="topbar" aria-label="Preferências de idioma e tema">
+      <div class="lang-switcher" role="group" aria-label="Idioma / Language / Sprache">
+        <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+        <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+      </div>
+
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Modo claro">
+        Modo claro
+      </button>
+    </nav>
+
+    <!-- Hero / Header -->
+    <header class="hero card">
+      <div class="hero-main">
+        <div class="photo-frame">
+          <img
+            src="assets/profile.jpg"
+            alt="Henrique Brisola Almeida Fogaça"
+            class="profile-photo"
+            width="120"
+            height="120"
+          />
+        </div>
+
+        <div class="hero-info">
+          <p class="eyebrow" id="eyebrow">Arquiteto de Soluções · Dados, Cloud &amp; Automação</p>
+          <h1>Henrique Brisola Almeida Fogaça</h1>
+          <p class="location">
+            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span id="location-text">Indaiatuba, SP — Brasil</span>
+          </p>
+
+          <!-- Print-only contact links -->
+          <p class="print-contacts">
+            henriquebrisola@gmail.com &nbsp;·&nbsp; linkedin.com/in/henriquebrisola &nbsp;·&nbsp; github.com/henriquebrisola
+          </p>
+
+          <!-- Interactive CTA Buttons -->
+          <div class="cta-group" role="group" aria-label="Ações de contato e download">
+            <a
+              id="btn-pdf"
+              href="assets/Henrique-Brisola-CV-PT.pdf"
+              download="Henrique-Brisola-CV-PT.pdf"
+              class="btn btn-primary"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span id="btn-pdf-label">Download PDF</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/henriquebrisola"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
+              </svg>
+              LinkedIn
+            </a>
+
+            <a
+              href="https://github.com/henriquebrisola"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z" />
+              </svg>
+              GitHub
+            </a>
+
+            <a
+              id="btn-email"
+              href="mailto:henriquebrisola@gmail.com?subject=Contato%20profissional%20%E2%80%94%20Curr%C3%ADculo"
+              class="btn btn-secondary"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <span id="btn-email-label">Enviar E-mail</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Highlights Strip -->
+      <div class="highlights-bar" id="highlights-bar"></div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="content-grid">
+      <!-- Left / Primary Column -->
+      <div class="primary-col">
+        <!-- Resumo Profissional -->
+        <section class="card section">
+          <h2 class="section-title" id="sec-summary">Resumo Profissional</h2>
+          <p class="summary-text" id="summary-text"></p>
+        </section>
+
+        <!-- Experiência Profissional -->
+        <section class="card section">
+          <h2 class="section-title" id="sec-experience">Experiência Profissional</h2>
+          <div class="timeline" id="timeline"></div>
+        </section>
+      </div>
+
+      <!-- Right / Sidebar Column -->
+      <aside class="sidebar-col">
+        <!-- Certificações -->
+        <section class="card section">
+          <h2 class="section-title" id="sec-certs">Certificações</h2>
+          <ul class="cert-list" id="cert-list"></ul>
+        </section>
+
+        <!-- Competências Técnicas -->
+        <section class="card section">
+          <h2 class="section-title" id="sec-skills">Stack &amp; Competências</h2>
+          <div id="skills-container"></div>
+        </section>
+
+        <!-- Formação Acadêmica -->
+        <section class="card section">
+          <h2 class="section-title" id="sec-education">Formação</h2>
+          <div class="edu-list" id="edu-list"></div>
+        </section>
+
+        <!-- Idiomas -->
+        <section class="card section">
+          <h2 class="section-title" id="sec-languages">Idiomas</h2>
+          <ul class="lang-list" id="lang-list"></ul>
+        </section>
+      </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p id="footer-location">Henrique Brisola Almeida Fogaça · Indaiatuba, SP</p>
+      <div class="footer-links">
+        <a id="footer-pdf" href="assets/Henrique-Brisola-CV-PT.pdf" download="Henrique-Brisola-CV-PT.pdf">PDF</a>
+        <span>·</span>
+        <a href="https://www.linkedin.com/in/henriquebrisola" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span>·</span>
+        <a href="https://github.com/henriquebrisola" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span>·</span>
+        <a href="mailto:henriquebrisola@gmail.com">henriquebrisola@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

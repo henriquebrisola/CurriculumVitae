@@ -1,0 +1,771 @@
+const TRANSLATIONS = {
+  pt: {
+    htmlLang: "pt-BR",
+    pageTitle: "Henrique Brisola — Arquiteto de Soluções | Dados, Cloud & Automação",
+    eyebrow: "Arquiteto de Soluções · Dados, Cloud & Automação",
+    location: "Indaiatuba, SP — Brasil",
+    themeToLight: "Modo claro",
+    themeToDark: "Modo escuro",
+    btnPdf: "Download PDF",
+    pdfHref: "assets/Henrique-Brisola-CV-PT.pdf",
+    pdfFilename: "Henrique-Brisola-CV-PT.pdf",
+    btnEmail: "Enviar E-mail",
+    emailSubject: "Contato profissional — Currículo",
+    highlights: [
+      { value: "10+ anos", label: "Cloud, Dados & Automação" },
+      { value: "Multi-Cloud", label: "Databricks · Azure · AWS" },
+      { value: "Setores Enterprise", label: "Aviação · Bancário · Telecom · Consumo" },
+    ],
+    secSummary: "Resumo",
+    summaryHtml:
+      "Arquiteto de Soluções com <strong>10+ anos</strong> em <strong>Arquitetura e Infraestrutura de Dados</strong>, <strong>Cloud (Azure e AWS)</strong>, <strong>FinOps</strong> e <strong>DevOps</strong> nos setores de Aviação, Bancário, Telecom e Consumo. Especialista em modernização para <strong>Databricks</strong>, governança <strong>CI/CD (Azure DevOps)</strong>, <strong>Power BI</strong>, <strong>Terraform</strong> e operação segura e escalável.",
+    secExperience: "Experiência Profissional",
+    minsait: {
+      role: "Arquiteto de Soluções & Infraestrutura de Dados",
+      company: "Minsait",
+      place: "São Paulo, SP",
+      period: "Mai 2022 – Atual",
+      subroles: [
+        {
+          title: "Arquiteto de Infraestrutura de Dados — GOL",
+          period: "Jan 2025 – Atual",
+          bullets: [
+            "Migração <strong>Synapse → Databricks</strong> (3 Workspaces), <strong>Delta Sharing</strong> e deploy automatizado de <strong>Power BI</strong> (HML/PRD) via Azure DevOps.",
+            "Gestão de Azure (Databricks, SQL, VNets, IAM, Monitor, Containers/Superset), FinOps de clusters e alinhamento com times globais.",
+          ],
+        },
+        {
+          title: "Engenheiro de Dados — B3",
+          period: "Jun – Set 2026",
+          bullets: [
+            "Indicadores de <strong>Day Trade Pessoa Física</strong> utilizando <strong>SQL</strong> e <strong>PySpark</strong> em Databricks.",
+          ],
+        },
+        {
+          title: "Engenheiro de Infraestrutura — Vivo",
+          period: "Set 2025 – Jun 2026",
+          bullets: [
+            "Iniciativa de <strong>FinOps em Azure</strong> com <strong>Databricks, Terraform e Power BI</strong>; migração de recursos, logs e <strong>SSO com Microsoft Entra ID</strong>.",
+          ],
+        },
+        {
+          title: "Arquiteto de Soluções — Heineken & ISA CTEEP",
+          period: "Mai 2022 – Mai 2025",
+          bullets: [
+            "Arquitetura de ETL/Power BI, governança Azure DevOps em 4 ambientes e liderança técnica de 6 profissionais (ADF, Databricks, Python e Power BI).",
+          ],
+        },
+      ],
+    },
+    otherRoles: [
+      {
+        role: "Engenheiro de Dados",
+        company: "GOL Linhas Aéreas",
+        place: "São Paulo, SP",
+        period: "Set 2021 – Mai 2022",
+        bullets: [
+          "Pipelines de ETL com <strong>Azure Data Factory</strong>, <strong>Databricks</strong> (Python, Spark, Pandas, SQL) e <strong>Azure Data Lake</strong> para apoio à decisão.",
+        ],
+      },
+      {
+        role: "Managed Services Enablement Analyst",
+        company: "Equinix Brasil",
+        place: "São Paulo, SP",
+        period: "Mai 2019 – Ago 2021",
+        bullets: [
+          "Automações DevOps e APIs em <strong>Python</strong> (ServiceNow, DOME, Oracle Cloud, Zabbix), relatórios de SLA, <strong>Puppet</strong> e multiplicador interno de <strong>AWS</strong>, Docker e CI/CD.",
+        ],
+      },
+      {
+        role: "Technology Services Associate Consultant",
+        company: "SoftwareONE Brasil",
+        place: "São Paulo, SP",
+        period: "Out 2014 – Abr 2019",
+        bullets: [
+          "Implementação, migração (266+ VMs) e <em>Cloud Assessments</em> (1.200+ servidores) em <strong>Azure e AWS</strong> para grandes contas (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) e padronização global de Cloud Advisory.",
+        ],
+      },
+    ],
+    secCerts: "Certificações",
+    certs: [
+      { name: "Data Analyst Associate", year: "Out 2026", issuer: "Databricks" },
+      { name: "Data Engineer Associate", year: "Mar 2026", issuer: "Databricks · renov. 2022" },
+      { name: "Solutions Architect – Associate", year: "Fev 2025", issuer: "AWS · renov. 2017" },
+      { name: "Azure Fundamentals (AZ-900)", year: "Dez 2022", issuer: "Microsoft Azure" },
+      { name: "Lakehouse Fundamentals", year: "Mai 2022", issuer: "Databricks" },
+      { name: "SysOps Administrator – Associate", year: "Dez 2017", issuer: "AWS" },
+      { name: "Azure Infrastructure (70-533)", year: "Jun 2016", issuer: "Microsoft · MCPS" },
+    ],
+    secSkills: "Stack Principal",
+    skillGroups: [
+      {
+        title: "Dados & Analytics",
+        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "Power BI", "Superset", "SQL"],
+      },
+      {
+        title: "Cloud, Segurança & FinOps",
+        tags: ["Azure", "AWS", "Entra ID (SSO)", "VNets / IAM", "Azure Monitor", "FinOps", "Data Lake"],
+      },
+      {
+        title: "DevOps, IaC & Código",
+        tags: ["Python", "Terraform", "Azure DevOps", "CI/CD", "Docker", "Kubernetes", "REST APIs", "Git"],
+      },
+    ],
+    secEducation: "Formação",
+    education: [
+      {
+        degree: "Pós em Gestão Estratégica de Negócios",
+        school: "Univ. Presbiteriana Mackenzie",
+        date: "2020 – 2021",
+      },
+      {
+        degree: "Bacharelado em Sistemas de Informação",
+        school: "Anhanguera Educacional",
+        date: "2012 – 2017",
+      },
+      {
+        degree: "Business & English Immersion",
+        school: "ILSC · Toronto, Canadá",
+        date: "2014 (6 meses)",
+      },
+    ],
+    secLanguages: "Idiomas",
+    languages: [
+      { name: "Português", level: "Nativo" },
+      { name: "Inglês", level: "Fluente" },
+      { name: "Alemão", level: "Básico" },
+      { name: "Espanhol", level: "Básico" },
+    ],
+    footerLocation: "Henrique Brisola Almeida Fogaça · Indaiatuba, SP",
+  },
+
+  en: {
+    htmlLang: "en",
+    pageTitle: "Henrique Brisola — Solutions Architect | Data, Cloud & Automation",
+    eyebrow: "Solutions Architect · Data, Cloud & Automation",
+    location: "Indaiatuba, SP — Brazil",
+    themeToLight: "Light mode",
+    themeToDark: "Dark mode",
+    btnPdf: "Download PDF",
+    pdfHref: "assets/Henrique-Brisola-CV-EN.pdf",
+    pdfFilename: "Henrique-Brisola-CV-EN.pdf",
+    btnEmail: "Send Email",
+    emailSubject: "Professional Inquiry — Resume",
+    highlights: [
+      { value: "10+ years", label: "Cloud, Data & Automation" },
+      { value: "Multi-Cloud", label: "Databricks · Azure · AWS" },
+      { value: "Enterprise Sectors", label: "Aviation · Banking · Telecom · CPG" },
+    ],
+    secSummary: "Summary",
+    summaryHtml:
+      "Solutions Architect with <strong>10+ years</strong> in <strong>Data Architecture & Infrastructure</strong>, <strong>Cloud (Azure & AWS)</strong>, <strong>FinOps</strong>, and <strong>DevOps</strong> across Aviation, Banking, Telecom, and CPG. Specialist in <strong>Databricks</strong> modernization, <strong>Azure DevOps CI/CD</strong> governance, <strong>Power BI</strong>, <strong>Terraform</strong>, and secure, scalable data platforms.",
+    secExperience: "Professional Experience",
+    minsait: {
+      role: "Solutions & Data Infrastructure Architect",
+      company: "Minsait",
+      place: "São Paulo, Brazil",
+      period: "May 2022 – Present",
+      subroles: [
+        {
+          title: "Data Infrastructure Architect — GOL Airlines",
+          period: "Jan 2025 – Present",
+          bullets: [
+            "Led <strong>Synapse → Databricks</strong> migration (3 Workspaces), <strong>Delta Sharing</strong>, and automated <strong>Power BI</strong> CI/CD deployments (Staging/Prod) via Azure DevOps.",
+            "Managed Azure infrastructure (Databricks, SQL, VNets, IAM, Monitor, Containers/Superset), cluster FinOps, and alignment with global teams.",
+          ],
+        },
+        {
+          title: "Data Engineer — B3 (Brazilian Stock Exchange)",
+          period: "Jun – Sep 2026",
+          bullets: [
+            "Built retail <strong>Day Trade</strong> analytical indicators using <strong>SQL</strong> and <strong>PySpark</strong> on Databricks.",
+          ],
+        },
+        {
+          title: "Infrastructure Engineer — Vivo (Telefónica)",
+          period: "Sep 2025 – Jun 2026",
+          bullets: [
+            "Delivered <strong>Azure FinOps</strong> cost optimization with <strong>Databricks, Terraform & Power BI</strong>; resource migrations, logging, and <strong>Microsoft Entra ID SSO</strong>.",
+          ],
+        },
+        {
+          title: "Solutions Architect — Heineken & ISA CTEEP",
+          period: "May 2022 – May 2025",
+          bullets: [
+            "ETL/Power BI architecture, Azure DevOps governance across 4 environments, and technical leadership of 6 engineers/analysts (ADF, Databricks, Python, Power BI).",
+          ],
+        },
+      ],
+    },
+    otherRoles: [
+      {
+        role: "Data Engineer",
+        company: "GOL Linhas Aéreas",
+        place: "São Paulo, Brazil",
+        period: "Sep 2021 – May 2022",
+        bullets: [
+          "Built ETL pipelines with <strong>Azure Data Factory</strong>, <strong>Databricks</strong> (Python, Spark, Pandas, SQL), and <strong>Azure Data Lake</strong> for executive decision support.",
+        ],
+      },
+      {
+        role: "Managed Services Enablement Analyst",
+        company: "Equinix Brazil",
+        place: "São Paulo, Brazil",
+        period: "May 2019 – Aug 2021",
+        bullets: [
+          "<strong>Python</strong> DevOps automations and REST APIs (ServiceNow, DOME, Oracle Cloud, Zabbix), SLA reporting, <strong>Puppet</strong>, and internal <strong>AWS</strong>, Docker & CI/CD trainer.",
+        ],
+      },
+      {
+        role: "Technology Services Associate Consultant",
+        company: "SoftwareONE Brazil",
+        place: "São Paulo, Brazil",
+        period: "Oct 2014 – Apr 2019",
+        bullets: [
+          "Cloud implementations, migrations (266+ VMs), and <em>Cloud Assessments</em> (1,200+ servers) on <strong>Azure & AWS</strong> for enterprise accounts (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) and global Cloud Advisory.",
+        ],
+      },
+    ],
+    secCerts: "Certifications",
+    certs: [
+      { name: "Data Analyst Associate", year: "Oct 2026", issuer: "Databricks" },
+      { name: "Data Engineer Associate", year: "Mar 2026", issuer: "Databricks · ren. 2022" },
+      { name: "Solutions Architect – Associate", year: "Feb 2025", issuer: "AWS · ren. 2017" },
+      { name: "Azure Fundamentals (AZ-900)", year: "Dec 2022", issuer: "Microsoft Azure" },
+      { name: "Lakehouse Fundamentals", year: "May 2022", issuer: "Databricks" },
+      { name: "SysOps Administrator – Associate", year: "Dec 2017", issuer: "AWS" },
+      { name: "Azure Infrastructure (70-533)", year: "Jun 2016", issuer: "Microsoft · MCPS" },
+    ],
+    secSkills: "Core Stack",
+    skillGroups: [
+      {
+        title: "Data & Analytics",
+        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "Power BI", "Superset", "SQL"],
+      },
+      {
+        title: "Cloud, Security & FinOps",
+        tags: ["Azure", "AWS", "Entra ID (SSO)", "VNets / IAM", "Azure Monitor", "FinOps", "Data Lake"],
+      },
+      {
+        title: "DevOps, IaC & Code",
+        tags: ["Python", "Terraform", "Azure DevOps", "CI/CD", "Docker", "Kubernetes", "REST APIs", "Git"],
+      },
+    ],
+    secEducation: "Education",
+    education: [
+      {
+        degree: "Postgrad in Strategic Business Management",
+        school: "Mackenzie Presbyterian University",
+        date: "2020 – 2021",
+      },
+      {
+        degree: "B.Sc. in Information Systems",
+        school: "Anhanguera Educacional",
+        date: "2012 – 2017",
+      },
+      {
+        degree: "Business & English Immersion",
+        school: "ILSC · Toronto, Canada",
+        date: "2014 (6 months)",
+      },
+    ],
+    secLanguages: "Languages",
+    languages: [
+      { name: "Portuguese", level: "Native" },
+      { name: "English", level: "Full Professional" },
+      { name: "German", level: "Elementary" },
+      { name: "Spanish", level: "Elementary" },
+    ],
+    footerLocation: "Henrique Brisola Almeida Fogaça · Indaiatuba, Brazil",
+  },
+
+  es: {
+    htmlLang: "es",
+    pageTitle: "Henrique Brisola — Arquitecto de Soluciones | Datos, Cloud y Automatización",
+    eyebrow: "Arquitecto de Soluciones · Datos, Cloud & Automatización",
+    location: "Indaiatuba, SP — Brasil",
+    themeToLight: "Modo claro",
+    themeToDark: "Modo oscuro",
+    btnPdf: "Descargar PDF",
+    pdfHref: "assets/Henrique-Brisola-CV-ES.pdf",
+    pdfFilename: "Henrique-Brisola-CV-ES.pdf",
+    btnEmail: "Enviar Correo",
+    emailSubject: "Contacto profesional — Currículum",
+    highlights: [
+      { value: "10+ años", label: "Cloud, Datos y Automatización" },
+      { value: "Multi-Cloud", label: "Databricks · Azure · AWS" },
+      { value: "Sectores Enterprise", label: "Aviación · Banca · Telecom · Consumo" },
+    ],
+    secSummary: "Resumen",
+    summaryHtml:
+      "Arquitecto de Soluciones con <strong>10+ años</strong> en <strong>Arquitectura e Infraestructura de Datos</strong>, <strong>Cloud (Azure y AWS)</strong>, <strong>FinOps</strong> y <strong>DevOps</strong> en los sectores de Aviación, Banca, Telecomunicaciones y Consumo. Especialista en modernización a <strong>Databricks</strong>, gobierno <strong>CI/CD (Azure DevOps)</strong>, <strong>Power BI</strong>, <strong>Terraform</strong> y operación segura y escalable.",
+    secExperience: "Experiencia Profesional",
+    minsait: {
+      role: "Arquitecto de Soluciones e Infraestructura de Datos",
+      company: "Minsait",
+      place: "São Paulo, Brasil",
+      period: "May 2022 – Actual",
+      subroles: [
+        {
+          title: "Arquitecto de Infraestructura de Datos — GOL",
+          period: "Ene 2025 – Actual",
+          bullets: [
+            "Migración <strong>Synapse → Databricks</strong> (3 Workspaces), <strong>Delta Sharing</strong> y despliegues automatizados de <strong>Power BI</strong> (HML/PRD) vía Azure DevOps.",
+            "Gestión de Azure (Databricks, SQL, VNets, IAM, Monitor, Containers/Superset), FinOps de clústeres y alineación con equipos globales.",
+          ],
+        },
+        {
+          title: "Ingeniero de Datos — B3 (Bolsa de Brasil)",
+          period: "Jun – Sep 2026",
+          bullets: [
+            "Indicadores de <strong>Day Trade Persona Física</strong> utilizando <strong>SQL</strong> y <strong>PySpark</strong> en Databricks.",
+          ],
+        },
+        {
+          title: "Ingeniero de Infraestructura — Vivo (Telefónica)",
+          period: "Sep 2025 – Jun 2026",
+          bullets: [
+            "Iniciativa de <strong>FinOps en Azure</strong> con <strong>Databricks, Terraform y Power BI</strong>; migración de recursos, logs y <strong>SSO con Microsoft Entra ID</strong>.",
+          ],
+        },
+        {
+          title: "Arquitecto de Soluciones — Heineken e ISA CTEEP",
+          period: "May 2022 – May 2025",
+          bullets: [
+            "Arquitectura de ETL/Power BI, gobierno Azure DevOps en 4 entornos y liderazgo técnico de 6 profesionales (ADF, Databricks, Python y Power BI).",
+          ],
+        },
+      ],
+    },
+    otherRoles: [
+      {
+        role: "Ingeniero de Datos",
+        company: "GOL Linhas Aéreas",
+        place: "São Paulo, Brasil",
+        period: "Sep 2021 – May 2022",
+        bullets: [
+          "Pipelines ETL con <strong>Azure Data Factory</strong>, <strong>Databricks</strong> (Python, Spark, Pandas, SQL) y <strong>Azure Data Lake</strong> para apoyo a la toma de decisiones.",
+        ],
+      },
+      {
+        role: "Managed Services Enablement Analyst",
+        company: "Equinix Brasil",
+        place: "São Paulo, Brasil",
+        period: "May 2019 – Ago 2021",
+        bullets: [
+          "Automatizaciones DevOps y APIs en <strong>Python</strong> (ServiceNow, DOME, Oracle Cloud, Zabbix), reportes de SLA, <strong>Puppet</strong> y formador interno de <strong>AWS</strong>, Docker y CI/CD.",
+        ],
+      },
+      {
+        role: "Technology Services Associate Consultant",
+        company: "SoftwareONE Brasil",
+        place: "São Paulo, Brasil",
+        period: "Oct 2014 – Abr 2019",
+        bullets: [
+          "Implementación, migración (266+ VMs) y <em>Cloud Assessments</em> (1.200+ servidores) en <strong>Azure y AWS</strong> para grandes cuentas (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) y estandarización global de Cloud Advisory.",
+        ],
+      },
+    ],
+    secCerts: "Certificaciones",
+    certs: [
+      { name: "Data Analyst Associate", year: "Oct 2026", issuer: "Databricks" },
+      { name: "Data Engineer Associate", year: "Mar 2026", issuer: "Databricks · renov. 2022" },
+      { name: "Solutions Architect – Associate", year: "Feb 2025", issuer: "AWS · renov. 2017" },
+      { name: "Azure Fundamentals (AZ-900)", year: "Dic 2022", issuer: "Microsoft Azure" },
+      { name: "Lakehouse Fundamentals", year: "May 2022", issuer: "Databricks" },
+      { name: "SysOps Administrator – Associate", year: "Dic 2017", issuer: "AWS" },
+      { name: "Azure Infrastructure (70-533)", year: "Jun 2016", issuer: "Microsoft · MCPS" },
+    ],
+    secSkills: "Stack Principal",
+    skillGroups: [
+      {
+        title: "Datos y Analytics",
+        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "Power BI", "Superset", "SQL"],
+      },
+      {
+        title: "Cloud, Seguridad y FinOps",
+        tags: ["Azure", "AWS", "Entra ID (SSO)", "VNets / IAM", "Azure Monitor", "FinOps", "Data Lake"],
+      },
+      {
+        title: "DevOps, IaC y Código",
+        tags: ["Python", "Terraform", "Azure DevOps", "CI/CD", "Docker", "Kubernetes", "REST APIs", "Git"],
+      },
+    ],
+    secEducation: "Formación",
+    education: [
+      {
+        degree: "Posgrado en Gestión Estratégica de Negocios",
+        school: "Univ. Presbiteriana Mackenzie",
+        date: "2020 – 2021",
+      },
+      {
+        degree: "Grado en Sistemas de Información",
+        school: "Anhanguera Educacional",
+        date: "2012 – 2017",
+      },
+      {
+        degree: "Business & English Immersion",
+        school: "ILSC · Toronto, Canadá",
+        date: "2014 (6 meses)",
+      },
+    ],
+    secLanguages: "Idiomas",
+    languages: [
+      { name: "Portugués", level: "Nativo" },
+      { name: "Inglés", level: "Fluido" },
+      { name: "Alemán", level: "Básico" },
+      { name: "Español", level: "Básico" },
+    ],
+    footerLocation: "Henrique Brisola Almeida Fogaça · Indaiatuba, Brasil",
+  },
+
+  de: {
+    htmlLang: "de",
+    pageTitle: "Henrique Brisola — Solutions Architect | Daten, Cloud & Automatisierung",
+    eyebrow: "Solutions Architect · Daten, Cloud & Automatisierung",
+    location: "Indaiatuba, SP — Brasilien",
+    themeToLight: "Heller Modus",
+    themeToDark: "Dunkler Modus",
+    btnPdf: "PDF herunterladen",
+    pdfHref: "assets/Henrique-Brisola-CV-DE.pdf",
+    pdfFilename: "Henrique-Brisola-CV-DE.pdf",
+    btnEmail: "E-Mail senden",
+    emailSubject: "Berufliche Anfrage — Lebenslauf",
+    highlights: [
+      { value: "10+ Jahre", label: "Cloud, Daten & Automatisierung" },
+      { value: "Multi-Cloud", label: "Databricks · Azure · AWS" },
+      { value: "Branchenfokus", label: "Luftfahrt · Banken · Telekom · Konsum" },
+    ],
+    secSummary: "Kurzprofil",
+    summaryHtml:
+      "Solutions Architect mit <strong>10+ Jahren</strong> Erfahrung in <strong>Datenarchitektur & -infrastruktur</strong>, <strong>Cloud (Azure & AWS)</strong>, <strong>FinOps</strong> und <strong>DevOps</strong> in Luftfahrt, Banken, Telekommunikation und Konsumgütern. Spezialisiert auf <strong>Databricks</strong>-Modernisierung, <strong>Azure DevOps CI/CD</strong>, <strong>Power BI</strong>, <strong>Terraform</strong> und skalierbare Plattformen.",
+    secExperience: "Berufserfahrung",
+    minsait: {
+      role: "Solutions & Data Infrastructure Architect",
+      company: "Minsait",
+      place: "São Paulo, Brasilien",
+      period: "Mai 2022 – Heute",
+      subroles: [
+        {
+          title: "Data Infrastructure Architect — GOL Airlines",
+          period: "Jan 2025 – Heute",
+          bullets: [
+            "Migration <strong>Synapse → Databricks</strong> (3 Workspaces), <strong>Delta Sharing</strong> und automatisierte <strong>Power-BI</strong>-Deployments (Test/Prod) via Azure DevOps.",
+            "Azure-Infrastruktur (Databricks, SQL, VNets, IAM, Monitor, Container/Superset), Cluster-FinOps und Zusammenarbeit mit globalen Teams.",
+          ],
+        },
+        {
+          title: "Data Engineer — B3 (Brasilianische Börse)",
+          period: "Jun – Sep 2026",
+          bullets: [
+            "Kennzahlen für <strong>Retail Day Trading</strong> mit <strong>SQL</strong> und <strong>PySpark</strong> auf Databricks.",
+          ],
+        },
+        {
+          title: "Infrastructure Engineer — Vivo (Telefónica)",
+          period: "Sep 2025 – Jun 2026",
+          bullets: [
+            "<strong>Azure-FinOps</strong> zur Kostenoptimierung mit <strong>Databricks, Terraform & Power BI</strong>; Ressourcenmigration, Logs und <strong>Microsoft Entra ID SSO</strong>.",
+          ],
+        },
+        {
+          title: "Solutions Architect — Heineken & ISA CTEEP",
+          period: "Mai 2022 – Mai 2025",
+          bullets: [
+            "ETL/Power-BI-Architektur, Azure-DevOps-Governance in 4 Umgebungen und technische Leitung von 6 Spezialisten (ADF, Databricks, Python, Power BI).",
+          ],
+        },
+      ],
+    },
+    otherRoles: [
+      {
+        role: "Data Engineer",
+        company: "GOL Linhas Aéreas",
+        place: "São Paulo, Brasilien",
+        period: "Sep 2021 – Mai 2022",
+        bullets: [
+          "ETL-Pipelines mit <strong>Azure Data Factory</strong>, <strong>Databricks</strong> (Python, Spark, Pandas, SQL) und <strong>Azure Data Lake</strong> zur Entscheidungsunterstützung.",
+        ],
+      },
+      {
+        role: "Managed Services Enablement Analyst",
+        company: "Equinix Brasil",
+        place: "São Paulo, Brasilien",
+        period: "Mai 2019 – Aug 2021",
+        bullets: [
+          "<strong>Python</strong>-DevOps-Automatisierung & REST-APIs (ServiceNow, DOME, Oracle Cloud, Zabbix), SLA-Berichte, <strong>Puppet</strong> sowie interner <strong>AWS</strong>-, Docker- & CI/CD-Trainer.",
+        ],
+      },
+      {
+        role: "Technology Services Associate Consultant",
+        company: "SoftwareONE Brasil",
+        place: "São Paulo, Brasilien",
+        period: "Okt 2014 – Apr 2019",
+        bullets: [
+          "Implementierung, Migration (266+ VMs) & <em>Cloud Assessments</em> (1.200+ Server) in <strong>Azure & AWS</strong> für Großkunden (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) sowie globales Cloud Advisory.",
+        ],
+      },
+    ],
+    secCerts: "Zertifizierungen",
+    certs: [
+      { name: "Data Analyst Associate", year: "Okt 2026", issuer: "Databricks" },
+      { name: "Data Engineer Associate", year: "Mär 2026", issuer: "Databricks · ern. 2022" },
+      { name: "Solutions Architect – Associate", year: "Feb 2025", issuer: "AWS · ern. 2017" },
+      { name: "Azure Fundamentals (AZ-900)", year: "Dez 2022", issuer: "Microsoft Azure" },
+      { name: "Lakehouse Fundamentals", year: "Mai 2022", issuer: "Databricks" },
+      { name: "SysOps Administrator – Associate", year: "Dez 2017", issuer: "AWS" },
+      { name: "Azure Infrastructure (70-533)", year: "Jun 2016", issuer: "Microsoft · MCPS" },
+    ],
+    secSkills: "Kern-Stack",
+    skillGroups: [
+      {
+        title: "Daten & Analytics",
+        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "Power BI", "Superset", "SQL"],
+      },
+      {
+        title: "Cloud, Sicherheit & FinOps",
+        tags: ["Azure", "AWS", "Entra ID (SSO)", "VNets / IAM", "Azure Monitor", "FinOps", "Data Lake"],
+      },
+      {
+        title: "DevOps, IaC & Code",
+        tags: ["Python", "Terraform", "Azure DevOps", "CI/CD", "Docker", "Kubernetes", "REST APIs", "Git"],
+      },
+    ],
+    secEducation: "Ausbildung",
+    education: [
+      {
+        degree: "Postgrad. Strategische Unternehmensführung",
+        school: "Univ. Presbiteriana Mackenzie",
+        date: "2020 – 2021",
+      },
+      {
+        degree: "B.Sc. Informationssysteme",
+        school: "Anhanguera Educacional",
+        date: "2012 – 2017",
+      },
+      {
+        degree: "Business & English Immersion",
+        school: "ILSC · Toronto, Kanada",
+        date: "2014 (6 Monate)",
+      },
+    ],
+    secLanguages: "Sprachen",
+    languages: [
+      { name: "Portugiesisch", level: "Muttersprache" },
+      { name: "Englisch", level: "Fließend" },
+      { name: "Deutsch", level: "Grundkenntnisse" },
+      { name: "Spanisch", level: "Grundkenntnisse" },
+    ],
+    footerLocation: "Henrique Brisola Almeida Fogaça · Indaiatuba, Brasilien",
+  },
+};
+
+const SUN_ICON = `<svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`;
+const MOON_ICON = `<svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>`;
+
+let currentLang = "pt";
+let currentTheme = "dark";
+
+function getInitialLang() {
+  const params = new URLSearchParams(window.location.search);
+  const q = (params.get("lang") || "").toLowerCase();
+  if (TRANSLATIONS[q]) return q;
+  try {
+    const saved = localStorage.getItem("cv-lang");
+    if (saved && TRANSLATIONS[saved]) return saved;
+  } catch (_) {}
+  return "pt";
+}
+
+function getInitialTheme() {
+  const params = new URLSearchParams(window.location.search);
+  const q = (params.get("theme") || "").toLowerCase();
+  if (q === "light" || q === "dark") return q;
+  try {
+    const saved = localStorage.getItem("cv-theme");
+    if (saved === "light" || saved === "dark") return saved;
+  } catch (_) {}
+  return "dark";
+}
+
+function applyTheme(theme) {
+  currentTheme = theme;
+  document.documentElement.setAttribute("data-theme", theme);
+  try {
+    localStorage.setItem("cv-theme", theme);
+  } catch (_) {}
+  updateThemeButton();
+}
+
+function updateThemeButton() {
+  const btn = document.getElementById("theme-toggle");
+  if (!btn) return;
+  const t = TRANSLATIONS[currentLang];
+  if (currentTheme === "dark") {
+    btn.innerHTML = `${SUN_ICON}<span>${t.themeToLight}</span>`;
+    btn.setAttribute("aria-label", t.themeToLight);
+  } else {
+    btn.innerHTML = `${MOON_ICON}<span>${t.themeToDark}</span>`;
+    btn.setAttribute("aria-label", t.themeToDark);
+  }
+}
+
+function renderLang(lang) {
+  if (!TRANSLATIONS[lang]) return;
+  currentLang = lang;
+  const t = TRANSLATIONS[lang];
+
+  try {
+    localStorage.setItem("cv-lang", lang);
+  } catch (_) {}
+
+  document.documentElement.lang = t.htmlLang;
+  document.title = t.pageTitle;
+
+  document.getElementById("eyebrow").textContent = t.eyebrow;
+  document.getElementById("location-text").textContent = t.location;
+
+  const pdfBtn = document.getElementById("btn-pdf");
+  pdfBtn.href = t.pdfHref;
+  pdfBtn.setAttribute("download", t.pdfFilename);
+  document.getElementById("btn-pdf-label").textContent = t.btnPdf;
+
+  const footerPdf = document.getElementById("footer-pdf");
+  footerPdf.href = t.pdfHref;
+  footerPdf.setAttribute("download", t.pdfFilename);
+
+  const emailBtn = document.getElementById("btn-email");
+  emailBtn.href = `mailto:henriquebrisola@gmail.com?subject=${encodeURIComponent(t.emailSubject)}`;
+  document.getElementById("btn-email-label").textContent = t.btnEmail;
+
+  document.getElementById("highlights-bar").innerHTML = t.highlights
+    .map(
+      (h) => `
+      <div class="highlight-item">
+        <span class="highlight-value">${h.value}</span>
+        <span class="highlight-label">${h.label}</span>
+      </div>`
+    )
+    .join("");
+
+  document.getElementById("sec-summary").textContent = t.secSummary;
+  document.getElementById("summary-text").innerHTML = t.summaryHtml;
+
+  document.getElementById("sec-experience").textContent = t.secExperience;
+  const m = t.minsait;
+  const minsaitHtml = `
+    <article class="role">
+      <div class="role-header">
+        <div>
+          <h3>${m.role}</h3>
+          <p class="company">${m.company} <span class="sep">·</span> ${m.place}</p>
+        </div>
+        <span class="period">${m.period}</span>
+      </div>
+      <div class="subroles">
+        ${m.subroles
+          .map(
+            (sr) => `
+          <div class="subrole">
+            <div class="subrole-header">
+              <span class="subrole-title">${sr.title}</span>
+              <span class="subrole-period">${sr.period}</span>
+            </div>
+            <ul class="role-list">
+              ${sr.bullets.map((b) => `<li>${b}</li>`).join("")}
+            </ul>
+          </div>`
+          )
+          .join("")}
+      </div>
+    </article>`;
+
+  const othersHtml = t.otherRoles
+    .map(
+      (r) => `
+      <article class="role">
+        <div class="role-header">
+          <div>
+            <h3>${r.role}</h3>
+            <p class="company">${r.company} <span class="sep">·</span> ${r.place}</p>
+          </div>
+          <span class="period">${r.period}</span>
+        </div>
+        <ul class="role-list">
+          ${r.bullets.map((b) => `<li>${b}</li>`).join("")}
+        </ul>
+      </article>`
+    )
+    .join("");
+
+  document.getElementById("timeline").innerHTML = minsaitHtml + othersHtml;
+
+  document.getElementById("sec-certs").textContent = t.secCerts;
+  document.getElementById("cert-list").innerHTML = t.certs
+    .map(
+      (c) => `
+      <li class="cert-item">
+        <div class="cert-top">
+          <span class="cert-name">${c.name}</span>
+          <span class="cert-year">${c.year}</span>
+        </div>
+        <span class="cert-issuer">${c.issuer}</span>
+      </li>`
+    )
+    .join("");
+
+  document.getElementById("sec-skills").textContent = t.secSkills;
+  document.getElementById("skills-container").innerHTML = t.skillGroups
+    .map(
+      (g) => `
+      <div class="skill-group">
+        <h3>${g.title}</h3>
+        <div class="tags">
+          ${g.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}
+        </div>
+      </div>`
+    )
+    .join("");
+
+  document.getElementById("sec-education").textContent = t.secEducation;
+  document.getElementById("edu-list").innerHTML = t.education
+    .map(
+      (e) => `
+      <div class="edu-item">
+        <h3>${e.degree}</h3>
+        <p class="edu-school">${e.school} <span class="sep">·</span> <span class="edu-date-inline">${e.date}</span></p>
+      </div>`
+    )
+    .join("");
+
+  document.getElementById("sec-languages").textContent = t.secLanguages;
+  document.getElementById("lang-list").innerHTML = t.languages
+    .map((l) => `<li><span>${l.name}</span><strong>${l.level}</strong></li>`)
+    .join("");
+
+  document.getElementById("footer-location").textContent = t.footerLocation;
+
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    const active = btn.dataset.lang === lang;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", String(active));
+  });
+
+  updateThemeButton();
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  applyTheme(getInitialTheme());
+  renderLang(getInitialLang());
+
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    btn.addEventListener("click", () => renderLang(btn.dataset.lang));
+  });
+
+  const themeBtn = document.getElementById("theme-toggle");
+  if (themeBtn) {
+    themeBtn.addEventListener("click", () => {
+      applyTheme(currentTheme === "dark" ? "light" : "dark");
+    });
+  }
+});
