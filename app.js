@@ -1,8 +1,8 @@
 const TRANSLATIONS = {
   pt: {
     htmlLang: "pt-BR",
-    pageTitle: "Henrique Brisola — Arquiteto de Soluções | Dados, Cloud & Automação",
-    eyebrow: "Arquiteto de Soluções · Dados, Cloud & Automação",
+    pageTitle: "Henrique Brisola — Arquiteto de Soluções & Engenharia de Dados | Databricks · Azure · AWS",
+    eyebrow: "Arquiteto de Soluções & Engenharia de Dados · Databricks · Azure · AWS",
     location: "Indaiatuba, SP — Brasil",
     themeToLight: "Modo claro",
     themeToDark: "Modo escuro",
@@ -12,47 +12,54 @@ const TRANSLATIONS = {
     btnEmail: "Enviar E-mail",
     emailSubject: "Contato profissional — Currículo",
     highlights: [
-      { value: "10+ anos", label: "Cloud, Dados & Automação" },
-      { value: "Multi-Cloud", label: "Databricks · Azure · AWS" },
-      { value: "Setores Enterprise", label: "Aviação · Bancário · Telecom · Consumo" },
+      { value: "10+ anos", label: "Dados, Cloud & Automação" },
+      { value: "Multi-Cloud", label: "Databricks · Azure · AWS · FinOps" },
+      { value: "Setores Enterprise", label: "Telecom · Aviação · Bancário · Consumo" },
     ],
     secSummary: "Resumo",
     summaryHtml:
-      "Arquiteto de Soluções com <strong>10+ anos</strong> em <strong>Arquitetura e Infraestrutura de Dados</strong>, <strong>Cloud (Azure e AWS)</strong>, <strong>FinOps</strong> e <strong>DevOps</strong> nos setores de Aviação, Bancário, Telecom e Consumo. Especialista em modernização para <strong>Databricks</strong>, governança <strong>CI/CD (Azure DevOps)</strong>, <strong>Power BI</strong>, <strong>Terraform</strong> e operação segura e escalável.",
+      "Arquiteto de Soluções e Engenheiro de Dados com <strong>10+ anos</strong> em <strong>Arquitetura e Infraestrutura de Dados</strong>, <strong>Cloud (Azure e AWS)</strong>, <strong>FinOps</strong> e <strong>DevOps</strong> nos setores de Telecom, Aviação, Bancário e Consumo. Especialista em migrações estratégicas para <strong>Databricks</strong> (Synapse e PostgreSQL), governança <strong>CI/CD (Azure DevOps)</strong>, <strong>Power BI</strong>, <strong>Terraform</strong> e operação segura e escalável.",
     secExperience: "Experiência Profissional",
     minsait: {
-      role: "Arquiteto de Soluções & Infraestrutura de Dados",
+      role: "Arquiteto de Soluções & Engenharia de Dados",
       company: "Minsait",
       place: "São Paulo, SP",
       period: "Mai 2022 – Atual",
       subroles: [
         {
+          title: "Engenheiro de Dados — Vivo",
+          period: "Out 2026 – Atual",
+          bullets: [
+            "Consultoria, arquitetura e migração de dados <strong>PostgreSQL → Databricks</strong>, aplicando boas práticas de extração, transformação e gravação de objetos em Lakehouse.",
+          ],
+        },
+        {
           title: "Arquiteto de Infraestrutura de Dados — GOL",
-          period: "Jan 2025 – Atual",
+          period: "Jan 2025 – Out 2026",
           bullets: [
             "Migração <strong>Synapse → Databricks</strong> (3 Workspaces), <strong>Delta Sharing</strong> e deploy automatizado de <strong>Power BI</strong> (HML/PRD) via Azure DevOps.",
-            "Gestão de Azure (Databricks, SQL, VNets, IAM, Monitor, Containers/Superset), FinOps de clusters e alinhamento com times globais.",
+            "Gestão Azure (Databricks, SQL, VNets, IAM, Monitor, Containers/Superset), FinOps de clusters e alinhamento técnico com times globais.",
           ],
         },
         {
           title: "Engenheiro de Dados — B3",
           period: "Jun – Set 2026",
           bullets: [
-            "Indicadores de <strong>Day Trade Pessoa Física</strong> utilizando <strong>SQL</strong> e <strong>PySpark</strong> em Databricks.",
+            "Implementação de indicadores de <strong>Day Trade Pessoa Física</strong> com <strong>SQL</strong> e <strong>PySpark</strong> em Databricks.",
           ],
         },
         {
           title: "Engenheiro de Infraestrutura — Vivo",
           period: "Set 2025 – Jun 2026",
           bullets: [
-            "Iniciativa de <strong>FinOps em Azure</strong> com <strong>Databricks, Terraform e Power BI</strong>; migração de recursos, logs e <strong>SSO com Microsoft Entra ID</strong>.",
+            "Projeto de <strong>FinOps em Azure</strong> com <strong>Databricks, Terraform e Power BI</strong>; migração de recursos, logs e <strong>SSO com Microsoft Entra ID</strong>.",
           ],
         },
         {
           title: "Arquiteto de Soluções — Heineken & ISA CTEEP",
           period: "Mai 2022 – Mai 2025",
           bullets: [
-            "Arquitetura de ETL/Power BI, governança Azure DevOps em 4 ambientes e liderança técnica de 6 profissionais (ADF, Databricks, Python e Power BI).",
+            "Arquitetura ETL/Power BI, governança Azure DevOps em 4 ambientes e liderança técnica de 6 profissionais (ADF, Databricks, Python e Power BI).",
           ],
         },
       ],
@@ -64,7 +71,7 @@ const TRANSLATIONS = {
         place: "São Paulo, SP",
         period: "Set 2021 – Mai 2022",
         bullets: [
-          "Pipelines de ETL com <strong>Azure Data Factory</strong>, <strong>Databricks</strong> (Python, Spark, Pandas, SQL) e <strong>Azure Data Lake</strong> para apoio à decisão.",
+          "Pipelines ETL com <strong>Azure Data Factory</strong>, <strong>Databricks</strong> (Python, Spark, Pandas, SQL) e <strong>Azure Data Lake</strong> para apoio à decisão.",
         ],
       },
       {
@@ -82,7 +89,7 @@ const TRANSLATIONS = {
         place: "São Paulo, SP",
         period: "Out 2014 – Abr 2019",
         bullets: [
-          "Implementação, migração (266+ VMs) e <em>Cloud Assessments</em> (1.200+ servidores) em <strong>Azure e AWS</strong> para grandes contas (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) e padronização global de Cloud Advisory.",
+          "Implementação, migração (266+ VMs) e <em>Cloud Assessments</em> (1.200+ servidores) em <strong>Azure e AWS</strong> (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) e padronização global de Cloud Advisory.",
         ],
       },
     ],
@@ -100,7 +107,7 @@ const TRANSLATIONS = {
     skillGroups: [
       {
         title: "Dados & Analytics",
-        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "Power BI", "Superset", "SQL"],
+        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "PostgreSQL", "Power BI", "SQL"],
       },
       {
         title: "Cloud, Segurança & FinOps",
@@ -132,7 +139,7 @@ const TRANSLATIONS = {
     secLanguages: "Idiomas",
     languages: [
       { name: "Português", level: "Nativo" },
-      { name: "Inglês", level: "Fluente" },
+      { name: "Inglês", level: "Avançado (Profissional)" },
       { name: "Alemão", level: "Básico" },
       { name: "Espanhol", level: "Básico" },
     ],
@@ -141,8 +148,8 @@ const TRANSLATIONS = {
 
   en: {
     htmlLang: "en",
-    pageTitle: "Henrique Brisola — Solutions Architect | Data, Cloud & Automation",
-    eyebrow: "Solutions Architect · Data, Cloud & Automation",
+    pageTitle: "Henrique Brisola — Solutions Architect & Data Engineering | Databricks · Azure · AWS",
+    eyebrow: "Solutions Architect & Data Engineering · Databricks · Azure · AWS",
     location: "Indaiatuba, SP — Brazil",
     themeToLight: "Light mode",
     themeToDark: "Dark mode",
@@ -152,23 +159,30 @@ const TRANSLATIONS = {
     btnEmail: "Send Email",
     emailSubject: "Professional Inquiry — Resume",
     highlights: [
-      { value: "10+ years", label: "Cloud, Data & Automation" },
-      { value: "Multi-Cloud", label: "Databricks · Azure · AWS" },
-      { value: "Enterprise Sectors", label: "Aviation · Banking · Telecom · CPG" },
+      { value: "10+ years", label: "Data, Cloud & Automation" },
+      { value: "Multi-Cloud", label: "Databricks · Azure · AWS · FinOps" },
+      { value: "Enterprise Sectors", label: "Telecom · Aviation · Banking · CPG" },
     ],
     secSummary: "Summary",
     summaryHtml:
-      "Solutions Architect with <strong>10+ years</strong> in <strong>Data Architecture & Infrastructure</strong>, <strong>Cloud (Azure & AWS)</strong>, <strong>FinOps</strong>, and <strong>DevOps</strong> across Aviation, Banking, Telecom, and CPG. Specialist in <strong>Databricks</strong> modernization, <strong>Azure DevOps CI/CD</strong> governance, <strong>Power BI</strong>, <strong>Terraform</strong>, and secure, scalable data platforms.",
+      "Solutions Architect & Data Engineer with <strong>10+ years</strong> in <strong>Data Architecture & Infrastructure</strong>, <strong>Cloud (Azure & AWS)</strong>, <strong>FinOps</strong>, and <strong>DevOps</strong> across Telecom, Aviation, Banking, and CPG. Specialist in strategic migrations to <strong>Databricks</strong> (Synapse & PostgreSQL), <strong>Azure DevOps CI/CD</strong> governance, <strong>Power BI</strong>, <strong>Terraform</strong>, and secure, scalable platforms.",
     secExperience: "Professional Experience",
     minsait: {
-      role: "Solutions & Data Infrastructure Architect",
+      role: "Solutions Architect & Data Engineering",
       company: "Minsait",
       place: "São Paulo, Brazil",
       period: "May 2022 – Present",
       subroles: [
         {
+          title: "Data Engineer — Vivo (Telefónica)",
+          period: "Oct 2026 – Present",
+          bullets: [
+            "Consulting, architecture, and <strong>PostgreSQL → Databricks</strong> data migration, applying Lakehouse best practices across extraction, transformation, and loading.",
+          ],
+        },
+        {
           title: "Data Infrastructure Architect — GOL Airlines",
-          period: "Jan 2025 – Present",
+          period: "Jan 2025 – Oct 2026",
           bullets: [
             "Led <strong>Synapse → Databricks</strong> migration (3 Workspaces), <strong>Delta Sharing</strong>, and automated <strong>Power BI</strong> CI/CD deployments (Staging/Prod) via Azure DevOps.",
             "Managed Azure infrastructure (Databricks, SQL, VNets, IAM, Monitor, Containers/Superset), cluster FinOps, and alignment with global teams.",
@@ -222,7 +236,7 @@ const TRANSLATIONS = {
         place: "São Paulo, Brazil",
         period: "Oct 2014 – Apr 2019",
         bullets: [
-          "Cloud implementations, migrations (266+ VMs), and <em>Cloud Assessments</em> (1,200+ servers) on <strong>Azure & AWS</strong> for enterprise accounts (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) and global Cloud Advisory.",
+          "Cloud implementations, migrations (266+ VMs), and <em>Cloud Assessments</em> (1,200+ servers) on <strong>Azure & AWS</strong> (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) and global Cloud Advisory.",
         ],
       },
     ],
@@ -240,7 +254,7 @@ const TRANSLATIONS = {
     skillGroups: [
       {
         title: "Data & Analytics",
-        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "Power BI", "Superset", "SQL"],
+        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "PostgreSQL", "Power BI", "SQL"],
       },
       {
         title: "Cloud, Security & FinOps",
@@ -272,7 +286,7 @@ const TRANSLATIONS = {
     secLanguages: "Languages",
     languages: [
       { name: "Portuguese", level: "Native" },
-      { name: "English", level: "Full Professional" },
+      { name: "English", level: "Professional Working" },
       { name: "German", level: "Elementary" },
       { name: "Spanish", level: "Elementary" },
     ],
@@ -281,8 +295,8 @@ const TRANSLATIONS = {
 
   es: {
     htmlLang: "es",
-    pageTitle: "Henrique Brisola — Arquitecto de Soluciones | Datos, Cloud y Automatización",
-    eyebrow: "Arquitecto de Soluciones · Datos, Cloud & Automatización",
+    pageTitle: "Henrique Brisola — Arquitecto de Soluciones e Ingeniería de Datos | Databricks · Azure · AWS",
+    eyebrow: "Arquitecto de Soluciones e Ingeniería de Datos · Databricks · Azure · AWS",
     location: "Indaiatuba, SP — Brasil",
     themeToLight: "Modo claro",
     themeToDark: "Modo oscuro",
@@ -292,47 +306,54 @@ const TRANSLATIONS = {
     btnEmail: "Enviar Correo",
     emailSubject: "Contacto profesional — Currículum",
     highlights: [
-      { value: "10+ años", label: "Cloud, Datos y Automatización" },
-      { value: "Multi-Cloud", label: "Databricks · Azure · AWS" },
-      { value: "Sectores Enterprise", label: "Aviación · Banca · Telecom · Consumo" },
+      { value: "10+ años", label: "Datos, Cloud y Automatización" },
+      { value: "Multi-Cloud", label: "Databricks · Azure · AWS · FinOps" },
+      { value: "Sectores Enterprise", label: "Telecom · Aviación · Banca · Consumo" },
     ],
     secSummary: "Resumen",
     summaryHtml:
-      "Arquitecto de Soluciones con <strong>10+ años</strong> en <strong>Arquitectura e Infraestructura de Datos</strong>, <strong>Cloud (Azure y AWS)</strong>, <strong>FinOps</strong> y <strong>DevOps</strong> en los sectores de Aviación, Banca, Telecomunicaciones y Consumo. Especialista en modernización a <strong>Databricks</strong>, gobierno <strong>CI/CD (Azure DevOps)</strong>, <strong>Power BI</strong>, <strong>Terraform</strong> y operación segura y escalable.",
+      "Arquitecto de Soluciones e Ingeniero de Datos con <strong>10+ años</strong> en <strong>Arquitectura e Infraestructura de Datos</strong>, <strong>Cloud (Azure y AWS)</strong>, <strong>FinOps</strong> y <strong>DevOps</strong> en Telecom, Aviación, Banca y Consumo. Especialista en migraciones estratégicas a <strong>Databricks</strong> (Synapse y PostgreSQL), gobierno <strong>CI/CD (Azure DevOps)</strong>, <strong>Power BI</strong>, <strong>Terraform</strong> y operación escalable.",
     secExperience: "Experiencia Profesional",
     minsait: {
-      role: "Arquitecto de Soluciones e Infraestructura de Datos",
+      role: "Arquitecto de Soluciones e Ingeniería de Datos",
       company: "Minsait",
       place: "São Paulo, Brasil",
       period: "May 2022 – Actual",
       subroles: [
         {
+          title: "Ingeniero de Datos — Vivo (Telefónica)",
+          period: "Oct 2026 – Actual",
+          bullets: [
+            "Consultoría, arquitectura y migración de datos <strong>PostgreSQL → Databricks</strong>, aplicando buenas prácticas de extracción, transformación y carga en Lakehouse.",
+          ],
+        },
+        {
           title: "Arquitecto de Infraestructura de Datos — GOL",
-          period: "Ene 2025 – Actual",
+          period: "Ene 2025 – Oct 2026",
           bullets: [
             "Migración <strong>Synapse → Databricks</strong> (3 Workspaces), <strong>Delta Sharing</strong> y despliegues automatizados de <strong>Power BI</strong> (HML/PRD) vía Azure DevOps.",
-            "Gestión de Azure (Databricks, SQL, VNets, IAM, Monitor, Containers/Superset), FinOps de clústeres y alineación con equipos globales.",
+            "Gestión Azure (Databricks, SQL, VNets, IAM, Monitor, Containers/Superset), FinOps de clústeres y alineación técnica con equipos globales.",
           ],
         },
         {
           title: "Ingeniero de Datos — B3 (Bolsa de Brasil)",
           period: "Jun – Sep 2026",
           bullets: [
-            "Indicadores de <strong>Day Trade Persona Física</strong> utilizando <strong>SQL</strong> y <strong>PySpark</strong> en Databricks.",
+            "Implementación de indicadores de <strong>Day Trade Persona Física</strong> con <strong>SQL</strong> y <strong>PySpark</strong> en Databricks.",
           ],
         },
         {
           title: "Ingeniero de Infraestructura — Vivo (Telefónica)",
           period: "Sep 2025 – Jun 2026",
           bullets: [
-            "Iniciativa de <strong>FinOps en Azure</strong> con <strong>Databricks, Terraform y Power BI</strong>; migración de recursos, logs y <strong>SSO con Microsoft Entra ID</strong>.",
+            "Proyecto de <strong>FinOps en Azure</strong> con <strong>Databricks, Terraform y Power BI</strong>; migración de recursos, logs y <strong>SSO con Microsoft Entra ID</strong>.",
           ],
         },
         {
           title: "Arquitecto de Soluciones — Heineken e ISA CTEEP",
           period: "May 2022 – May 2025",
           bullets: [
-            "Arquitectura de ETL/Power BI, gobierno Azure DevOps en 4 entornos y liderazgo técnico de 6 profesionales (ADF, Databricks, Python y Power BI).",
+            "Arquitectura ETL/Power BI, gobierno Azure DevOps en 4 entornos y liderazgo técnico de 6 profesionales (ADF, Databricks, Python y Power BI).",
           ],
         },
       ],
@@ -362,7 +383,7 @@ const TRANSLATIONS = {
         place: "São Paulo, Brasil",
         period: "Oct 2014 – Abr 2019",
         bullets: [
-          "Implementación, migración (266+ VMs) y <em>Cloud Assessments</em> (1.200+ servidores) en <strong>Azure y AWS</strong> para grandes cuentas (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) y estandarización global de Cloud Advisory.",
+          "Implementación, migración (266+ VMs) y <em>Cloud Assessments</em> (1.200+ servidores) en <strong>Azure y AWS</strong> (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) y estandarización global de Cloud Advisory.",
         ],
       },
     ],
@@ -380,7 +401,7 @@ const TRANSLATIONS = {
     skillGroups: [
       {
         title: "Datos y Analytics",
-        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "Power BI", "Superset", "SQL"],
+        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "PostgreSQL", "Power BI", "SQL"],
       },
       {
         title: "Cloud, Seguridad y FinOps",
@@ -412,7 +433,7 @@ const TRANSLATIONS = {
     secLanguages: "Idiomas",
     languages: [
       { name: "Portugués", level: "Nativo" },
-      { name: "Inglés", level: "Fluido" },
+      { name: "Inglés", level: "Avanzado (Profesional)" },
       { name: "Alemán", level: "Básico" },
       { name: "Español", level: "Básico" },
     ],
@@ -421,8 +442,8 @@ const TRANSLATIONS = {
 
   de: {
     htmlLang: "de",
-    pageTitle: "Henrique Brisola — Solutions Architect | Daten, Cloud & Automatisierung",
-    eyebrow: "Solutions Architect · Daten, Cloud & Automatisierung",
+    pageTitle: "Henrique Brisola — Solutions Architect & Data Engineering | Databricks · Azure · AWS",
+    eyebrow: "Solutions Architect & Data Engineering · Databricks · Azure · AWS",
     location: "Indaiatuba, SP — Brasilien",
     themeToLight: "Heller Modus",
     themeToDark: "Dunkler Modus",
@@ -432,23 +453,30 @@ const TRANSLATIONS = {
     btnEmail: "E-Mail senden",
     emailSubject: "Berufliche Anfrage — Lebenslauf",
     highlights: [
-      { value: "10+ Jahre", label: "Cloud, Daten & Automatisierung" },
-      { value: "Multi-Cloud", label: "Databricks · Azure · AWS" },
-      { value: "Branchenfokus", label: "Luftfahrt · Banken · Telekom · Konsum" },
+      { value: "10+ Jahre", label: "Daten, Cloud & Automatisierung" },
+      { value: "Multi-Cloud", label: "Databricks · Azure · AWS · FinOps" },
+      { value: "Branchenfokus", label: "Telekom · Luftfahrt · Banken · Konsum" },
     ],
     secSummary: "Kurzprofil",
     summaryHtml:
-      "Solutions Architect mit <strong>10+ Jahren</strong> Erfahrung in <strong>Datenarchitektur & -infrastruktur</strong>, <strong>Cloud (Azure & AWS)</strong>, <strong>FinOps</strong> und <strong>DevOps</strong> in Luftfahrt, Banken, Telekommunikation und Konsumgütern. Spezialisiert auf <strong>Databricks</strong>-Modernisierung, <strong>Azure DevOps CI/CD</strong>, <strong>Power BI</strong>, <strong>Terraform</strong> und skalierbare Plattformen.",
+      "Solutions Architect & Data Engineer mit <strong>10+ Jahren</strong> Erfahrung in <strong>Datenarchitektur & -infrastruktur</strong>, <strong>Cloud (Azure & AWS)</strong>, <strong>FinOps</strong> und <strong>DevOps</strong> in Telekom, Luftfahrt, Banken und Konsumgütern. Spezialisiert auf <strong>Databricks</strong>-Migrationen (Synapse & PostgreSQL), <strong>Azure DevOps CI/CD</strong>, <strong>Power BI</strong>, <strong>Terraform</strong> und skalierbare Plattformen.",
     secExperience: "Berufserfahrung",
     minsait: {
-      role: "Solutions & Data Infrastructure Architect",
+      role: "Solutions Architect & Data Engineering",
       company: "Minsait",
       place: "São Paulo, Brasilien",
       period: "Mai 2022 – Heute",
       subroles: [
         {
+          title: "Data Engineer — Vivo (Telefónica)",
+          period: "Okt 2026 – Heute",
+          bullets: [
+            "Beratung, Architektur und Datenmigration <strong>PostgreSQL → Databricks</strong> nach Lakehouse-Best-Practices für Extraktion, Transformation und Speicherung.",
+          ],
+        },
+        {
           title: "Data Infrastructure Architect — GOL Airlines",
-          period: "Jan 2025 – Heute",
+          period: "Jan 2025 – Okt 2026",
           bullets: [
             "Migration <strong>Synapse → Databricks</strong> (3 Workspaces), <strong>Delta Sharing</strong> und automatisierte <strong>Power-BI</strong>-Deployments (Test/Prod) via Azure DevOps.",
             "Azure-Infrastruktur (Databricks, SQL, VNets, IAM, Monitor, Container/Superset), Cluster-FinOps und Zusammenarbeit mit globalen Teams.",
@@ -458,7 +486,7 @@ const TRANSLATIONS = {
           title: "Data Engineer — B3 (Brasilianische Börse)",
           period: "Jun – Sep 2026",
           bullets: [
-            "Kennzahlen für <strong>Retail Day Trading</strong> mit <strong>SQL</strong> und <strong>PySpark</strong> auf Databricks.",
+            "Entwicklung von Kennzahlen für <strong>Retail Day Trading</strong> mit <strong>SQL</strong> und <strong>PySpark</strong> auf Databricks.",
           ],
         },
         {
@@ -502,7 +530,7 @@ const TRANSLATIONS = {
         place: "São Paulo, Brasilien",
         period: "Okt 2014 – Apr 2019",
         bullets: [
-          "Implementierung, Migration (266+ VMs) & <em>Cloud Assessments</em> (1.200+ Server) in <strong>Azure & AWS</strong> für Großkunden (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) sowie globales Cloud Advisory.",
+          "Implementierung, Migration (266+ VMs) & <em>Cloud Assessments</em> (1.200+ Server) in <strong>Azure & AWS</strong> (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) sowie globales Cloud Advisory.",
         ],
       },
     ],
@@ -520,7 +548,7 @@ const TRANSLATIONS = {
     skillGroups: [
       {
         title: "Daten & Analytics",
-        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "Power BI", "Superset", "SQL"],
+        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "PostgreSQL", "Power BI", "SQL"],
       },
       {
         title: "Cloud, Sicherheit & FinOps",
@@ -552,7 +580,7 @@ const TRANSLATIONS = {
     secLanguages: "Sprachen",
     languages: [
       { name: "Portugiesisch", level: "Muttersprache" },
-      { name: "Englisch", level: "Fließend" },
+      { name: "Englisch", level: "Berufssicher (B2/C1)" },
       { name: "Deutsch", level: "Grundkenntnisse" },
       { name: "Spanisch", level: "Grundkenntnisse" },
     ],
