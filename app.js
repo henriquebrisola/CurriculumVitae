@@ -1,5 +1,17 @@
 const SUPPORTED_LANGS = ["pt", "en", "es", "de"];
 
+const CERT_URLS = {
+  dbAnalyst2026: "https://credentials.databricks.com/b11092a4-ab02-47d3-a04b-ed563c689fed",
+  dbEngineer2026: "https://credentials.databricks.com/76d68e9a-c954-4f26-b4ab-b03678945c16",
+  dbEngineer2022: "https://credentials.databricks.com/32e77a6d-0e7c-41af-8584-9edfad4d722a",
+  awsSaa2025: "https://www.credly.com/badges/bef3764b-0528-4cb9-bbcd-518b7f9d48e7/public_url",
+  awsSaa2017: "https://www.credly.com/badges/0ac1d6cb-9821-452f-9032-938828d53ab0",
+  az900: "https://www.credly.com/badges/e6920930-c52c-4383-8970-31e878443cc8/public_url",
+  dbLakehouse2022: "https://credentials.databricks.com/3f47c1f9-dce4-4b49-8081-ea2e67d52850",
+  awsSysops2017: "https://www.credly.com/badges/9bd03ca2-72dd-4dd6-95df-1935812cc98c",
+  az70533: "https://www.credly.com/badges/3d94919b-5ca8-4027-bb44-77ade81f27f2/public_url",
+};
+
 const TRANSLATIONS = {
   pt: {
     htmlLang: "pt-BR",
@@ -98,14 +110,15 @@ const TRANSLATIONS = {
       },
     ],
     secCerts: "Certificações",
+    certVerifyLabel: "Verificar credencial",
     certs: [
-      { name: "Data Analyst Associate", year: "Out 2026", issuer: "Databricks" },
-      { name: "Data Engineer Associate", year: "Mar 2026", issuer: "Databricks · renov. 2022" },
-      { name: "Solutions Architect – Associate", year: "Fev 2025", issuer: "AWS · renov. 2017" },
-      { name: "Azure Fundamentals (AZ-900)", year: "Dez 2022", issuer: "Microsoft Azure" },
-      { name: "Lakehouse Fundamentals", year: "Mai 2022", issuer: "Databricks" },
-      { name: "SysOps Administrator – Associate", year: "Dez 2017", issuer: "AWS" },
-      { name: "Azure Infrastructure (70-533)", year: "Jun 2016", issuer: "Microsoft · MCPS" },
+      { name: "Data Analyst Associate", year: "Out 2026", issuer: "Databricks", url: CERT_URLS.dbAnalyst2026 },
+      { name: "Data Engineer Associate", year: "Mar 2026", issuer: "Databricks", url: CERT_URLS.dbEngineer2026, prevLabel: "renov. 2022", prevUrl: CERT_URLS.dbEngineer2022 },
+      { name: "Solutions Architect – Associate", year: "Fev 2025", issuer: "AWS", url: CERT_URLS.awsSaa2025, prevLabel: "renov. 2017", prevUrl: CERT_URLS.awsSaa2017 },
+      { name: "Azure Fundamentals (AZ-900)", year: "Dez 2022", issuer: "Microsoft Azure", url: CERT_URLS.az900 },
+      { name: "Lakehouse Fundamentals", year: "Mai 2022", issuer: "Databricks", url: CERT_URLS.dbLakehouse2022 },
+      { name: "SysOps Administrator – Associate", year: "Dez 2017", issuer: "AWS", url: CERT_URLS.awsSysops2017 },
+      { name: "Azure Infrastructure (70-533)", year: "Jun 2016", issuer: "Microsoft · MCPS", url: CERT_URLS.az70533 },
     ],
     secSkills: "Stack Principal",
     skillGroups: [
@@ -247,14 +260,15 @@ const TRANSLATIONS = {
       },
     ],
     secCerts: "Certifications",
+    certVerifyLabel: "Verify credential",
     certs: [
-      { name: "Data Analyst Associate", year: "Oct 2026", issuer: "Databricks" },
-      { name: "Data Engineer Associate", year: "Mar 2026", issuer: "Databricks · ren. 2022" },
-      { name: "Solutions Architect – Associate", year: "Feb 2025", issuer: "AWS · ren. 2017" },
-      { name: "Azure Fundamentals (AZ-900)", year: "Dec 2022", issuer: "Microsoft Azure" },
-      { name: "Lakehouse Fundamentals", year: "May 2022", issuer: "Databricks" },
-      { name: "SysOps Administrator – Associate", year: "Dec 2017", issuer: "AWS" },
-      { name: "Azure Infrastructure (70-533)", year: "Jun 2016", issuer: "Microsoft · MCPS" },
+      { name: "Data Analyst Associate", year: "Oct 2026", issuer: "Databricks", url: CERT_URLS.dbAnalyst2026 },
+      { name: "Data Engineer Associate", year: "Mar 2026", issuer: "Databricks", url: CERT_URLS.dbEngineer2026, prevLabel: "ren. 2022", prevUrl: CERT_URLS.dbEngineer2022 },
+      { name: "Solutions Architect – Associate", year: "Feb 2025", issuer: "AWS", url: CERT_URLS.awsSaa2025, prevLabel: "ren. 2017", prevUrl: CERT_URLS.awsSaa2017 },
+      { name: "Azure Fundamentals (AZ-900)", year: "Dec 2022", issuer: "Microsoft Azure", url: CERT_URLS.az900 },
+      { name: "Lakehouse Fundamentals", year: "May 2022", issuer: "Databricks", url: CERT_URLS.dbLakehouse2022 },
+      { name: "SysOps Administrator – Associate", year: "Dec 2017", issuer: "AWS", url: CERT_URLS.awsSysops2017 },
+      { name: "Azure Infrastructure (70-533)", year: "Jun 2016", issuer: "Microsoft · MCPS", url: CERT_URLS.az70533 },
     ],
     secSkills: "Core Stack",
     skillGroups: [
@@ -396,14 +410,15 @@ const TRANSLATIONS = {
       },
     ],
     secCerts: "Certificaciones",
+    certVerifyLabel: "Verificar credencial",
     certs: [
-      { name: "Data Analyst Associate", year: "Oct 2026", issuer: "Databricks" },
-      { name: "Data Engineer Associate", year: "Mar 2026", issuer: "Databricks · renov. 2022" },
-      { name: "Solutions Architect – Associate", year: "Feb 2025", issuer: "AWS · renov. 2017" },
-      { name: "Azure Fundamentals (AZ-900)", year: "Dic 2022", issuer: "Microsoft Azure" },
-      { name: "Lakehouse Fundamentals", year: "May 2022", issuer: "Databricks" },
-      { name: "SysOps Administrator – Associate", year: "Dic 2017", issuer: "AWS" },
-      { name: "Azure Infrastructure (70-533)", year: "Jun 2016", issuer: "Microsoft · MCPS" },
+      { name: "Data Analyst Associate", year: "Oct 2026", issuer: "Databricks", url: CERT_URLS.dbAnalyst2026 },
+      { name: "Data Engineer Associate", year: "Mar 2026", issuer: "Databricks", url: CERT_URLS.dbEngineer2026, prevLabel: "renov. 2022", prevUrl: CERT_URLS.dbEngineer2022 },
+      { name: "Solutions Architect – Associate", year: "Feb 2025", issuer: "AWS", url: CERT_URLS.awsSaa2025, prevLabel: "renov. 2017", prevUrl: CERT_URLS.awsSaa2017 },
+      { name: "Azure Fundamentals (AZ-900)", year: "Dic 2022", issuer: "Microsoft Azure", url: CERT_URLS.az900 },
+      { name: "Lakehouse Fundamentals", year: "May 2022", issuer: "Databricks", url: CERT_URLS.dbLakehouse2022 },
+      { name: "SysOps Administrator – Associate", year: "Dic 2017", issuer: "AWS", url: CERT_URLS.awsSysops2017 },
+      { name: "Azure Infrastructure (70-533)", year: "Jun 2016", issuer: "Microsoft · MCPS", url: CERT_URLS.az70533 },
     ],
     secSkills: "Stack Principal",
     skillGroups: [
@@ -545,14 +560,15 @@ const TRANSLATIONS = {
       },
     ],
     secCerts: "Zertifizierungen",
+    certVerifyLabel: "Zertifikat prüfen",
     certs: [
-      { name: "Data Analyst Associate", year: "Okt 2026", issuer: "Databricks" },
-      { name: "Data Engineer Associate", year: "Mär 2026", issuer: "Databricks · ern. 2022" },
-      { name: "Solutions Architect – Associate", year: "Feb 2025", issuer: "AWS · ern. 2017" },
-      { name: "Azure Fundamentals (AZ-900)", year: "Dez 2022", issuer: "Microsoft Azure" },
-      { name: "Lakehouse Fundamentals", year: "Mai 2022", issuer: "Databricks" },
-      { name: "SysOps Administrator – Associate", year: "Dez 2017", issuer: "AWS" },
-      { name: "Azure Infrastructure (70-533)", year: "Jun 2016", issuer: "Microsoft · MCPS" },
+      { name: "Data Analyst Associate", year: "Okt 2026", issuer: "Databricks", url: CERT_URLS.dbAnalyst2026 },
+      { name: "Data Engineer Associate", year: "Mär 2026", issuer: "Databricks", url: CERT_URLS.dbEngineer2026, prevLabel: "ern. 2022", prevUrl: CERT_URLS.dbEngineer2022 },
+      { name: "Solutions Architect – Associate", year: "Feb 2025", issuer: "AWS", url: CERT_URLS.awsSaa2025, prevLabel: "ern. 2017", prevUrl: CERT_URLS.awsSaa2017 },
+      { name: "Azure Fundamentals (AZ-900)", year: "Dez 2022", issuer: "Microsoft Azure", url: CERT_URLS.az900 },
+      { name: "Lakehouse Fundamentals", year: "Mai 2022", issuer: "Databricks", url: CERT_URLS.dbLakehouse2022 },
+      { name: "SysOps Administrator – Associate", year: "Dez 2017", issuer: "AWS", url: CERT_URLS.awsSysops2017 },
+      { name: "Azure Infrastructure (70-533)", year: "Jun 2016", issuer: "Microsoft · MCPS", url: CERT_URLS.az70533 },
     ],
     secSkills: "Kern-Stack",
     skillGroups: [
@@ -599,6 +615,7 @@ const TRANSLATIONS = {
 };
 
 const EMAIL_ADDRESS = "henriquebrisola@gmail.com";
+const EXT_LINK_ICON = `<svg class="cert-ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`;
 const SUN_ICON = `<svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`;
 const MOON_ICON = `<svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>`;
 
@@ -781,16 +798,21 @@ function renderLang(lang, options = {}) {
 
   document.getElementById("sec-certs").textContent = t.secCerts;
   document.getElementById("cert-list").innerHTML = t.certs
-    .map(
-      (c) => `
+    .map((c) => {
+      const prevHtml = c.prevUrl
+        ? ` · <a class="cert-prev-link" href="${c.prevUrl}" target="_blank" rel="noopener noreferrer" title="${t.certVerifyLabel}: ${c.name} (${c.prevLabel})">${c.prevLabel}</a>`
+        : "";
+      return `
       <li class="cert-item">
         <div class="cert-top">
-          <span class="cert-name">${c.name}</span>
+          <a class="cert-link" href="${c.url}" target="_blank" rel="noopener noreferrer" title="${t.certVerifyLabel}: ${c.name}">
+            <span class="cert-name">${c.name}</span>${EXT_LINK_ICON}
+          </a>
           <span class="cert-year">${c.year}</span>
         </div>
-        <span class="cert-issuer">${c.issuer}</span>
-      </li>`
-    )
+        <span class="cert-issuer">${c.issuer}${prevHtml}</span>
+      </li>`;
+    })
     .join("");
 
   document.getElementById("sec-skills").textContent = t.secSkills;
