@@ -5,8 +5,10 @@ Página estática de currículo publicada via **GitHub Pages**, com versão resu
 ## Recursos
 
 - **Modo escuro por padrão** com botão para alternar para **modo claro** (preferência salva no navegador).
-- **Multi-idioma**: seletor **PT · EN · ES · DE** (Português, Inglês, Espanhol e Alemão), também acessível via URL (`?lang=pt`, `?lang=en`, `?lang=es`, `?lang=de`).
+- **Detecção automática de idioma**: identifica o idioma do navegador (`PT`, `EN`, `ES`, `DE`) com fallback automático para **Inglês (`EN`)** para outros idiomas.
+- **Multi-idioma com URL compartilhável**: seletor **PT · EN · ES · DE** sincronizado com a URL (`?lang=pt`, `?lang=en`, `?lang=es`, `?lang=de`).
 - **Download em PDF por idioma**: baixa automaticamente a versão em 1 página A4 correspondente ao idioma ativo (`PT`, `EN`, `ES` ou `DE`).
+- **Cópia rápida de e-mail & SEO**: clique para copiar `henriquebrisola@gmail.com`, conteúdo pré-renderizado no HTML, OpenGraph e JSON-LD.
 - **Privacidade**: sem exposição de número de celular ou endereço residencial completo.
 
 ## Estrutura

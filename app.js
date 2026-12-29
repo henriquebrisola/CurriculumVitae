@@ -1,3 +1,5 @@
+const SUPPORTED_LANGS = ["pt", "en", "es", "de"];
+
 const TRANSLATIONS = {
   pt: {
     htmlLang: "pt-BR",
@@ -11,6 +13,8 @@ const TRANSLATIONS = {
     pdfFilename: "Henrique-Brisola-CV-PT.pdf",
     btnEmail: "Enviar E-mail",
     emailSubject: "Contato profissional — Currículo",
+    copyEmailTitle: "Copiar e-mail",
+    copyEmailCopied: "Copiado!",
     highlights: [
       { value: "10+ anos", label: "Dados, Cloud & Automação" },
       { value: "Multi-Cloud", label: "Databricks · Azure · AWS · FinOps" },
@@ -107,7 +111,7 @@ const TRANSLATIONS = {
     skillGroups: [
       {
         title: "Dados & Analytics",
-        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "PostgreSQL", "Power BI", "SQL"],
+        tags: ["Databricks", "PySpark", "Delta Lake / Sharing", "Data Factory", "Synapse", "PostgreSQL", "Power BI", "SQL"],
       },
       {
         title: "Cloud, Segurança & FinOps",
@@ -158,6 +162,8 @@ const TRANSLATIONS = {
     pdfFilename: "Henrique-Brisola-CV-EN.pdf",
     btnEmail: "Send Email",
     emailSubject: "Professional Inquiry — Resume",
+    copyEmailTitle: "Copy email",
+    copyEmailCopied: "Copied!",
     highlights: [
       { value: "10+ years", label: "Data, Cloud & Automation" },
       { value: "Multi-Cloud", label: "Databricks · Azure · AWS · FinOps" },
@@ -254,7 +260,7 @@ const TRANSLATIONS = {
     skillGroups: [
       {
         title: "Data & Analytics",
-        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "PostgreSQL", "Power BI", "SQL"],
+        tags: ["Databricks", "PySpark", "Delta Lake / Sharing", "Data Factory", "Synapse", "PostgreSQL", "Power BI", "SQL"],
       },
       {
         title: "Cloud, Security & FinOps",
@@ -305,6 +311,8 @@ const TRANSLATIONS = {
     pdfFilename: "Henrique-Brisola-CV-ES.pdf",
     btnEmail: "Enviar Correo",
     emailSubject: "Contacto profesional — Currículum",
+    copyEmailTitle: "Copiar correo",
+    copyEmailCopied: "¡Copiado!",
     highlights: [
       { value: "10+ años", label: "Datos, Cloud y Automatización" },
       { value: "Multi-Cloud", label: "Databricks · Azure · AWS · FinOps" },
@@ -401,7 +409,7 @@ const TRANSLATIONS = {
     skillGroups: [
       {
         title: "Datos y Analytics",
-        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "PostgreSQL", "Power BI", "SQL"],
+        tags: ["Databricks", "PySpark", "Delta Lake / Sharing", "Data Factory", "Synapse", "PostgreSQL", "Power BI", "SQL"],
       },
       {
         title: "Cloud, Seguridad y FinOps",
@@ -452,6 +460,8 @@ const TRANSLATIONS = {
     pdfFilename: "Henrique-Brisola-CV-DE.pdf",
     btnEmail: "E-Mail senden",
     emailSubject: "Berufliche Anfrage — Lebenslauf",
+    copyEmailTitle: "E-Mail kopieren",
+    copyEmailCopied: "Kopiert!",
     highlights: [
       { value: "10+ Jahre", label: "Daten, Cloud & Automatisierung" },
       { value: "Multi-Cloud", label: "Databricks · Azure · AWS · FinOps" },
@@ -548,7 +558,7 @@ const TRANSLATIONS = {
     skillGroups: [
       {
         title: "Daten & Analytics",
-        tags: ["Databricks", "PySpark", "Delta Sharing", "Data Factory", "Synapse", "PostgreSQL", "Power BI", "SQL"],
+        tags: ["Databricks", "PySpark", "Delta Lake / Sharing", "Data Factory", "Synapse", "PostgreSQL", "Power BI", "SQL"],
       },
       {
         title: "Cloud, Sicherheit & FinOps",
@@ -588,11 +598,29 @@ const TRANSLATIONS = {
   },
 };
 
+const EMAIL_ADDRESS = "henriquebrisola@gmail.com";
 const SUN_ICON = `<svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`;
 const MOON_ICON = `<svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>`;
 
-let currentLang = "pt";
+let currentLang = "en";
 let currentTheme = "dark";
+let copyResetTimer = null;
+
+function detectBrowserLang() {
+  const candidates =
+    Array.isArray(navigator.languages) && navigator.languages.length > 0
+      ? navigator.languages
+      : [navigator.language || navigator.userLanguage || ""];
+
+  for (const locale of candidates) {
+    if (!locale) continue;
+    const base = String(locale).toLowerCase().split("-")[0];
+    if (SUPPORTED_LANGS.includes(base)) {
+      return base;
+    }
+  }
+  return "en"; // Default fallback to English if browser language is not in PT/EN/ES/DE
+}
 
 function getInitialLang() {
   const params = new URLSearchParams(window.location.search);
@@ -602,7 +630,7 @@ function getInitialLang() {
     const saved = localStorage.getItem("cv-lang");
     if (saved && TRANSLATIONS[saved]) return saved;
   } catch (_) {}
-  return "pt";
+  return detectBrowserLang();
 }
 
 function getInitialTheme() {
@@ -614,6 +642,15 @@ function getInitialTheme() {
     if (saved === "light" || saved === "dark") return saved;
   } catch (_) {}
   return "dark";
+}
+
+function syncLangToUrl(lang) {
+  try {
+    if (window.location.protocol !== "http:" && window.location.protocol !== "https:") return;
+    const url = new URL(window.location.href);
+    url.searchParams.set("lang", lang);
+    window.history.replaceState({}, "", url.toString());
+  } catch (_) {}
 }
 
 function applyTheme(theme) {
@@ -638,20 +675,34 @@ function updateThemeButton() {
   }
 }
 
-function renderLang(lang) {
+function renderLang(lang, options = {}) {
   if (!TRANSLATIONS[lang]) return;
   currentLang = lang;
   const t = TRANSLATIONS[lang];
 
-  try {
-    localStorage.setItem("cv-lang", lang);
-  } catch (_) {}
+  if (options.persist) {
+    try {
+      localStorage.setItem("cv-lang", lang);
+    } catch (_) {}
+  }
+  if (options.syncUrl) {
+    syncLangToUrl(lang);
+  }
 
   document.documentElement.lang = t.htmlLang;
   document.title = t.pageTitle;
 
   document.getElementById("eyebrow").textContent = t.eyebrow;
   document.getElementById("location-text").textContent = t.location;
+
+  const copyBtn = document.getElementById("btn-copy-email");
+  if (copyBtn) {
+    copyBtn.setAttribute("title", t.copyEmailTitle);
+    copyBtn.setAttribute("aria-label", `${t.copyEmailTitle}: ${EMAIL_ADDRESS}`);
+    const label = document.getElementById("copy-email-label");
+    if (label) label.textContent = EMAIL_ADDRESS;
+    copyBtn.classList.remove("copied");
+  }
 
   const pdfBtn = document.getElementById("btn-pdf");
   pdfBtn.href = t.pdfHref;
@@ -663,7 +714,7 @@ function renderLang(lang) {
   footerPdf.setAttribute("download", t.pdfFilename);
 
   const emailBtn = document.getElementById("btn-email");
-  emailBtn.href = `mailto:henriquebrisola@gmail.com?subject=${encodeURIComponent(t.emailSubject)}`;
+  emailBtn.href = `mailto:${EMAIL_ADDRESS}?subject=${encodeURIComponent(t.emailSubject)}`;
   document.getElementById("btn-email-label").textContent = t.btnEmail;
 
   document.getElementById("highlights-bar").innerHTML = t.highlights
@@ -782,12 +833,44 @@ function renderLang(lang) {
   updateThemeButton();
 }
 
+async function copyEmailToClipboard() {
+  const btn = document.getElementById("btn-copy-email");
+  const label = document.getElementById("copy-email-label");
+  if (!btn || !label) return;
+
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(EMAIL_ADDRESS);
+    } else {
+      const tmp = document.createElement("textarea");
+      tmp.value = EMAIL_ADDRESS;
+      tmp.setAttribute("readonly", "");
+      tmp.style.position = "absolute";
+      tmp.style.left = "-9999px";
+      document.body.appendChild(tmp);
+      tmp.select();
+      document.execCommand("copy");
+      document.body.removeChild(tmp);
+    }
+    const t = TRANSLATIONS[currentLang];
+    btn.classList.add("copied");
+    label.textContent = t.copyEmailCopied;
+    if (copyResetTimer) clearTimeout(copyResetTimer);
+    copyResetTimer = setTimeout(() => {
+      btn.classList.remove("copied");
+      label.textContent = EMAIL_ADDRESS;
+    }, 1800);
+  } catch (_) {}
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   applyTheme(getInitialTheme());
-  renderLang(getInitialLang());
+  renderLang(getInitialLang(), { persist: false, syncUrl: false });
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.addEventListener("click", () => renderLang(btn.dataset.lang));
+    btn.addEventListener("click", () => {
+      renderLang(btn.dataset.lang, { persist: true, syncUrl: true });
+    });
   });
 
   const themeBtn = document.getElementById("theme-toggle");
@@ -795,5 +878,10 @@ document.addEventListener("DOMContentLoaded", () => {
     themeBtn.addEventListener("click", () => {
       applyTheme(currentTheme === "dark" ? "light" : "dark");
     });
+  }
+
+  const copyBtn = document.getElementById("btn-copy-email");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", copyEmailToClipboard);
   }
 });

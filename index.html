@@ -8,12 +8,23 @@
     name="description"
     content="Currículo de Henrique Brisola Almeida Fogaça — Arquiteto de Soluções e Engenheiro de Dados especializado em Databricks, Microsoft Azure, AWS, PostgreSQL, FinOps, Terraform e DevOps."
   />
+  <link rel="canonical" href="https://henriquebrisola.github.io/CurriculumVitae/" />
   <meta property="og:title" content="Henrique Brisola — Solutions Architect &amp; Data Engineering" />
   <meta
     property="og:description"
-    content="10+ anos em Arquitetura e Engenharia de Dados, Cloud (Azure & AWS), migrações para Databricks, FinOps, Terraform e DevOps."
+    content="10+ anos em Arquitetura e Engenharia de Dados, Cloud (Azure &amp; AWS), migrações para Databricks, FinOps, Terraform e DevOps."
   />
   <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://henriquebrisola.github.io/CurriculumVitae/" />
+  <meta property="og:image" content="https://henriquebrisola.github.io/CurriculumVitae/assets/profile.jpg" />
+  <meta property="og:image:alt" content="Henrique Brisola Almeida Fogaça" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Henrique Brisola — Solutions Architect &amp; Data Engineering" />
+  <meta
+    name="twitter:description"
+    content="10+ anos em Arquitetura e Engenharia de Dados, Databricks, Microsoft Azure, AWS, FinOps e DevOps."
+  />
+  <meta name="twitter:image" content="https://henriquebrisola.github.io/CurriculumVitae/assets/profile.jpg" />
   <link
     rel="icon"
     type="image/svg+xml"
@@ -26,6 +37,45 @@
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Henrique Brisola Almeida Fogaça",
+      "jobTitle": "Solutions Architect & Data Engineer",
+      "url": "https://henriquebrisola.github.io/CurriculumVitae/",
+      "image": "https://henriquebrisola.github.io/CurriculumVitae/assets/profile.jpg",
+      "email": "mailto:henriquebrisola@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Indaiatuba",
+        "addressRegion": "SP",
+        "addressCountry": "BR"
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Minsait"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/henriquebrisola",
+        "https://github.com/henriquebrisola"
+      ],
+      "knowsAbout": [
+        "Databricks",
+        "Microsoft Azure",
+        "Amazon Web Services",
+        "Data Engineering",
+        "Solutions Architecture",
+        "FinOps",
+        "Terraform",
+        "Azure DevOps",
+        "Power BI",
+        "PostgreSQL",
+        "Python",
+        "PySpark"
+      ]
+    }
+  </script>
   <script>
     (function () {
       var q = new URLSearchParams(location.search).get("theme");
@@ -36,7 +86,7 @@
 </head>
 <body>
   <div class="page-wrapper">
-    <!-- Top Controls: Language Switcher (PT / EN / DE) + Theme Toggle -->
+    <!-- Top Controls: Language Switcher (PT / EN / ES / DE) + Theme Toggle -->
     <nav class="topbar" aria-label="Preferências de idioma e tema">
       <div class="lang-switcher" role="group" aria-label="Idioma / Language / Sprache">
         <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
@@ -66,13 +116,29 @@
         <div class="hero-info">
           <p class="eyebrow" id="eyebrow">Arquiteto de Soluções &amp; Engenharia de Dados · Databricks · Azure · AWS</p>
           <h1>Henrique Brisola Almeida Fogaça</h1>
-          <p class="location">
-            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z" />
-              <circle cx="12" cy="10" r="3" />
-            </svg>
-            <span id="location-text">Indaiatuba, SP — Brasil</span>
-          </p>
+          <div class="meta-row">
+            <p class="location">
+              <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span id="location-text">Indaiatuba, SP — Brasil</span>
+            </p>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <button
+              type="button"
+              id="btn-copy-email"
+              class="copy-email-btn"
+              title="Copiar e-mail"
+              aria-label="Copiar e-mail: henriquebrisola@gmail.com"
+            >
+              <span id="copy-email-label">henriquebrisola@gmail.com</span>
+              <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+            </button>
+          </div>
 
           <!-- Print-only contact links -->
           <p class="print-contacts">
@@ -134,24 +200,136 @@
         </div>
       </div>
 
-      <!-- Key Highlights Strip -->
-      <div class="highlights-bar" id="highlights-bar"></div>
+      <!-- Key Highlights Strip (pre-rendered for SEO & zero CLS) -->
+      <div class="highlights-bar" id="highlights-bar">
+        <div class="highlight-item">
+          <span class="highlight-value">10+ anos</span>
+          <span class="highlight-label">Dados, Cloud &amp; Automação</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-value">Multi-Cloud</span>
+          <span class="highlight-label">Databricks · Azure · AWS · FinOps</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-value">Setores Enterprise</span>
+          <span class="highlight-label">Telecom · Aviação · Bancário · Consumo</span>
+        </div>
+      </div>
     </header>
 
-    <!-- Main Content Grid -->
+    <!-- Main Content Grid (pre-rendered default PT content for crawlers/ATS & instant paint) -->
     <main class="content-grid">
       <!-- Left / Primary Column -->
       <div class="primary-col">
         <!-- Resumo Profissional -->
         <section class="card section">
-          <h2 class="section-title" id="sec-summary">Resumo Profissional</h2>
-          <p class="summary-text" id="summary-text"></p>
+          <h2 class="section-title" id="sec-summary">Resumo</h2>
+          <p class="summary-text" id="summary-text">
+            Arquiteto de Soluções e Engenheiro de Dados com <strong>10+ anos</strong> em <strong>Arquitetura e Infraestrutura de Dados</strong>, <strong>Cloud (Azure e AWS)</strong>, <strong>FinOps</strong> e <strong>DevOps</strong> nos setores de Telecom, Aviação, Bancário e Consumo. Especialista em migrações estratégicas para <strong>Databricks</strong> (Synapse e PostgreSQL), governança <strong>CI/CD (Azure DevOps)</strong>, <strong>Power BI</strong>, <strong>Terraform</strong> e operação segura e escalável.
+          </p>
         </section>
 
         <!-- Experiência Profissional -->
         <section class="card section">
           <h2 class="section-title" id="sec-experience">Experiência Profissional</h2>
-          <div class="timeline" id="timeline"></div>
+          <div class="timeline" id="timeline">
+            <article class="role">
+              <div class="role-header">
+                <div>
+                  <h3>Arquiteto de Soluções &amp; Engenharia de Dados</h3>
+                  <p class="company">Minsait <span class="sep">·</span> São Paulo, SP</p>
+                </div>
+                <span class="period">Mai 2022 – Atual</span>
+              </div>
+              <div class="subroles">
+                <div class="subrole">
+                  <div class="subrole-header">
+                    <span class="subrole-title">Engenheiro de Dados — Vivo</span>
+                    <span class="subrole-period">Out 2026 – Atual</span>
+                  </div>
+                  <ul class="role-list">
+                    <li>Consultoria, arquitetura e migração de dados <strong>PostgreSQL → Databricks</strong>, aplicando boas práticas de extração, transformação e gravação de objetos em Lakehouse.</li>
+                  </ul>
+                </div>
+                <div class="subrole">
+                  <div class="subrole-header">
+                    <span class="subrole-title">Arquiteto de Infraestrutura de Dados — GOL</span>
+                    <span class="subrole-period">Jan 2025 – Out 2026</span>
+                  </div>
+                  <ul class="role-list">
+                    <li>Migração <strong>Synapse → Databricks</strong> (3 Workspaces), <strong>Delta Sharing</strong> e deploy automatizado de <strong>Power BI</strong> (HML/PRD) via Azure DevOps.</li>
+                    <li>Gestão Azure (Databricks, SQL, VNets, IAM, Monitor, Containers/Superset), FinOps de clusters e alinhamento técnico com times globais.</li>
+                  </ul>
+                </div>
+                <div class="subrole">
+                  <div class="subrole-header">
+                    <span class="subrole-title">Engenheiro de Dados — B3</span>
+                    <span class="subrole-period">Jun – Set 2026</span>
+                  </div>
+                  <ul class="role-list">
+                    <li>Implementação de indicadores de <strong>Day Trade Pessoa Física</strong> com <strong>SQL</strong> e <strong>PySpark</strong> em Databricks.</li>
+                  </ul>
+                </div>
+                <div class="subrole">
+                  <div class="subrole-header">
+                    <span class="subrole-title">Engenheiro de Infraestrutura — Vivo</span>
+                    <span class="subrole-period">Set 2025 – Jun 2026</span>
+                  </div>
+                  <ul class="role-list">
+                    <li>Projeto de <strong>FinOps em Azure</strong> com <strong>Databricks, Terraform e Power BI</strong>; migração de recursos, logs e <strong>SSO com Microsoft Entra ID</strong>.</li>
+                  </ul>
+                </div>
+                <div class="subrole">
+                  <div class="subrole-header">
+                    <span class="subrole-title">Arquiteto de Soluções — Heineken &amp; ISA CTEEP</span>
+                    <span class="subrole-period">Mai 2022 – Mai 2025</span>
+                  </div>
+                  <ul class="role-list">
+                    <li>Arquitetura ETL/Power BI, governança Azure DevOps em 4 ambientes e liderança técnica de 6 profissionais (ADF, Databricks, Python e Power BI).</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="role">
+              <div class="role-header">
+                <div>
+                  <h3>Engenheiro de Dados</h3>
+                  <p class="company">GOL Linhas Aéreas <span class="sep">·</span> São Paulo, SP</p>
+                </div>
+                <span class="period">Set 2021 – Mai 2022</span>
+              </div>
+              <ul class="role-list">
+                <li>Pipelines ETL com <strong>Azure Data Factory</strong>, <strong>Databricks</strong> (Python, Spark, Pandas, SQL) e <strong>Azure Data Lake</strong> para apoio à decisão.</li>
+              </ul>
+            </article>
+
+            <article class="role">
+              <div class="role-header">
+                <div>
+                  <h3>Managed Services Enablement Analyst</h3>
+                  <p class="company">Equinix Brasil <span class="sep">·</span> São Paulo, SP</p>
+                </div>
+                <span class="period">Mai 2019 – Ago 2021</span>
+              </div>
+              <ul class="role-list">
+                <li>Automações DevOps e APIs em <strong>Python</strong> (ServiceNow, DOME, Oracle Cloud, Zabbix), relatórios de SLA, <strong>Puppet</strong> e multiplicador interno de <strong>AWS</strong>, Docker e CI/CD.</li>
+              </ul>
+            </article>
+
+            <article class="role">
+              <div class="role-header">
+                <div>
+                  <h3>Technology Services Associate Consultant</h3>
+                  <p class="company">SoftwareONE Brasil <span class="sep">·</span> São Paulo, SP</p>
+                </div>
+                <span class="period">Out 2014 – Abr 2019</span>
+              </div>
+              <ul class="role-list">
+                <li>Implementação, migração (266+ VMs) e <em>Cloud Assessments</em> (1.200+ servidores) em <strong>Azure e AWS</strong> (Itaú/RedeCard, Rodobens, Atento, Duratex, Yamaha) e padronização global de Cloud Advisory.</li>
+              </ul>
+            </article>
+          </div>
         </section>
       </div>
 
@@ -160,25 +338,111 @@
         <!-- Certificações -->
         <section class="card section">
           <h2 class="section-title" id="sec-certs">Certificações</h2>
-          <ul class="cert-list" id="cert-list"></ul>
+          <ul class="cert-list" id="cert-list">
+            <li class="cert-item">
+              <div class="cert-top"><span class="cert-name">Data Analyst Associate</span><span class="cert-year">Out 2026</span></div>
+              <span class="cert-issuer">Databricks</span>
+            </li>
+            <li class="cert-item">
+              <div class="cert-top"><span class="cert-name">Data Engineer Associate</span><span class="cert-year">Mar 2026</span></div>
+              <span class="cert-issuer">Databricks · renov. 2022</span>
+            </li>
+            <li class="cert-item">
+              <div class="cert-top"><span class="cert-name">Solutions Architect – Associate</span><span class="cert-year">Fev 2025</span></div>
+              <span class="cert-issuer">AWS · renov. 2017</span>
+            </li>
+            <li class="cert-item">
+              <div class="cert-top"><span class="cert-name">Azure Fundamentals (AZ-900)</span><span class="cert-year">Dez 2022</span></div>
+              <span class="cert-issuer">Microsoft Azure</span>
+            </li>
+            <li class="cert-item">
+              <div class="cert-top"><span class="cert-name">Lakehouse Fundamentals</span><span class="cert-year">Mai 2022</span></div>
+              <span class="cert-issuer">Databricks</span>
+            </li>
+            <li class="cert-item">
+              <div class="cert-top"><span class="cert-name">SysOps Administrator – Associate</span><span class="cert-year">Dez 2017</span></div>
+              <span class="cert-issuer">AWS</span>
+            </li>
+            <li class="cert-item">
+              <div class="cert-top"><span class="cert-name">Azure Infrastructure (70-533)</span><span class="cert-year">Jun 2016</span></div>
+              <span class="cert-issuer">Microsoft · MCPS</span>
+            </li>
+          </ul>
         </section>
 
         <!-- Competências Técnicas -->
         <section class="card section">
-          <h2 class="section-title" id="sec-skills">Stack &amp; Competências</h2>
-          <div id="skills-container"></div>
+          <h2 class="section-title" id="sec-skills">Stack Principal</h2>
+          <div id="skills-container">
+            <div class="skill-group">
+              <h3>Dados &amp; Analytics</h3>
+              <div class="tags">
+                <span class="tag">Databricks</span>
+                <span class="tag">PySpark</span>
+                <span class="tag">Delta Lake / Sharing</span>
+                <span class="tag">Data Factory</span>
+                <span class="tag">Synapse</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Power BI</span>
+                <span class="tag">SQL</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Cloud, Segurança &amp; FinOps</h3>
+              <div class="tags">
+                <span class="tag">Azure</span>
+                <span class="tag">AWS</span>
+                <span class="tag">Entra ID (SSO)</span>
+                <span class="tag">VNets / IAM</span>
+                <span class="tag">Azure Monitor</span>
+                <span class="tag">FinOps</span>
+                <span class="tag">Data Lake</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>DevOps, IaC &amp; Código</h3>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Terraform</span>
+                <span class="tag">Azure DevOps</span>
+                <span class="tag">CI/CD</span>
+                <span class="tag">Docker</span>
+                <span class="tag">Kubernetes</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">Git</span>
+              </div>
+            </div>
+          </div>
         </section>
 
         <!-- Formação Acadêmica -->
         <section class="card section">
           <h2 class="section-title" id="sec-education">Formação</h2>
-          <div class="edu-list" id="edu-list"></div>
+          <div class="edu-list" id="edu-list">
+            <div class="edu-item">
+              <h3>Pós em Gestão Estratégica de Negócios</h3>
+              <p class="edu-school">Univ. Presbiteriana Mackenzie <span class="sep">·</span> <span class="edu-date-inline">2020 – 2021</span></p>
+            </div>
+            <div class="edu-item">
+              <h3>Bacharelado em Sistemas de Informação</h3>
+              <p class="edu-school">Anhanguera Educacional <span class="sep">·</span> <span class="edu-date-inline">2012 – 2017</span></p>
+            </div>
+            <div class="edu-item">
+              <h3>Business &amp; English Immersion</h3>
+              <p class="edu-school">ILSC · Toronto, Canadá <span class="sep">·</span> <span class="edu-date-inline">2014 (6 meses)</span></p>
+            </div>
+          </div>
         </section>
 
         <!-- Idiomas -->
         <section class="card section">
           <h2 class="section-title" id="sec-languages">Idiomas</h2>
-          <ul class="lang-list" id="lang-list"></ul>
+          <ul class="lang-list" id="lang-list">
+            <li><span>Português</span><strong>Nativo</strong></li>
+            <li><span>Inglês</span><strong>Avançado (Profissional)</strong></li>
+            <li><span>Alemão</span><strong>Básico</strong></li>
+            <li><span>Espanhol</span><strong>Básico</strong></li>
+          </ul>
         </section>
       </aside>
     </main>

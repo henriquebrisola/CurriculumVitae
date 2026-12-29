@@ -206,13 +206,62 @@ h1, h2, h3, h4, p, ul {
   color: var(--ink);
 }
 
-.location {
+.meta-row {
   margin-top: 6px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.location {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   font-size: 14px;
   color: var(--ink-muted);
+}
+
+.meta-sep {
+  color: var(--border-strong);
+  font-size: 14px;
+}
+
+.copy-email-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 2px 6px;
+  margin: -2px -6px;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.copy-email-btn:hover {
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  border-color: var(--accent-border);
+}
+
+.copy-email-btn.copied {
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  border-color: var(--accent-border);
+  font-weight: 600;
+}
+
+.icon-copy {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  opacity: 0.8;
 }
 
 .icon-inline {
@@ -670,6 +719,10 @@ h1, h2, h3, h4, p, ul {
     gap: 16px;
   }
 
+  .meta-row {
+    justify-content: center;
+  }
+
   .location {
     justify-content: center;
   }
@@ -733,8 +786,14 @@ h1, h2, h3, h4, p, ul {
 
   .topbar,
   .cta-group,
+  .meta-sep,
+  .copy-email-btn,
   .footer {
     display: none !important;
+  }
+
+  .meta-row {
+    margin-top: 2px;
   }
 
   .card {
