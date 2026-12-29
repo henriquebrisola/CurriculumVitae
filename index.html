@@ -86,18 +86,26 @@
 </head>
 <body>
   <div class="page-wrapper">
-    <!-- Top Controls: Language Switcher (PT / EN / ES / DE) + Theme Toggle -->
-    <nav class="topbar" aria-label="Preferências de idioma e tema">
-      <div class="lang-switcher" role="group" aria-label="Idioma / Language / Sprache">
-        <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
-        <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+    <!-- Top Controls: Site Navigation + Language Switcher (PT / EN / ES / DE) + Theme Toggle -->
+    <nav class="topbar" aria-label="Navegação e preferências">
+      <div class="site-nav" role="navigation" aria-label="Páginas do currículo">
+        <a id="nav-cv" href="index.html" class="nav-link active" aria-current="page">Currículo</a>
+        <a id="nav-projects" href="projects.html" class="nav-link">Projetos</a>
+        <a id="nav-about" href="about.html" class="nav-link">Além do Código</a>
       </div>
 
-      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Modo claro">
-        Modo claro
-      </button>
+      <div class="topbar-controls">
+        <div class="lang-switcher" role="group" aria-label="Idioma / Language / Sprache">
+          <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-btn" aria-label="Modo claro">
+          Modo claro
+        </button>
+      </div>
     </nav>
 
     <!-- Hero / Header -->
@@ -497,6 +505,7 @@
     </footer>
   </div>
 
-  <script src="app.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/cv.js"></script>
 </body>
 </html>

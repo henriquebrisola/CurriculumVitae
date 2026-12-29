@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projetos &amp; Portfólio — Henrique Brisola</title>
+  <meta
+    name="description"
+    content="Portfólio completo de projetos de Henrique Brisola Almeida Fogaça em Engenharia de Dados, Databricks, Azure, AWS, FinOps, DevOps, Apps Android e Open Source."
+  />
+  <link rel="canonical" href="https://henriquebrisola.github.io/CurriculumVitae/projects.html" />
+  <meta property="og:title" content="Projetos &amp; Portfólio — Henrique Brisola" />
+  <meta
+    property="og:description"
+    content="Projetos enterprise em Databricks, Azure, AWS, FinOps, CI/CD e iniciativas open source em Kotlin e Python."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://henriquebrisola.github.io/CurriculumVitae/projects.html" />
+  <meta property="og:image" content="https://henriquebrisola.github.io/CurriculumVitae/assets/profile.jpg" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1120'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%232dd4bf' font-family='Inter,Arial,sans-serif' font-size='26' font-weight='700'%3EHB%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search).get("theme");
+      var t = (q === "light" || q === "dark") ? q : (localStorage.getItem("cv-theme") || "dark");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Top Controls -->
+    <nav class="topbar" aria-label="Navegação e preferências">
+      <div class="site-nav" role="navigation" aria-label="Páginas do currículo">
+        <a id="nav-cv" href="index.html" class="nav-link">Currículo</a>
+        <a id="nav-projects" href="projects.html" class="nav-link active" aria-current="page">Projetos</a>
+        <a id="nav-about" href="about.html" class="nav-link">Além do Código</a>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="lang-switcher" role="group" aria-label="Idioma / Language / Sprache">
+          <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+          <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-btn" aria-label="Modo claro">
+          Modo claro
+        </button>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="card page-hero">
+      <p class="eyebrow" id="proj-eyebrow">Portfólio Técnico · 2015 – 2026</p>
+      <h1 id="proj-title">Projetos &amp; Entregas</h1>
+      <p class="page-lead" id="proj-lead">
+        Histórico consolidado de arquiteturas de dados, migrações em nuvem, automações DevOps, treinamentos técnicos e projetos open source.
+      </p>
+
+      <div class="filter-bar" id="filter-bar" role="group" aria-label="Filtrar projetos por categoria"></div>
+    </header>
+
+    <!-- Block 1: Featured / Recent Projects -->
+    <section class="card section" id="block-featured">
+      <div class="projects-block-header">
+        <h2 class="section-title" id="sec-featured">Projetos em Destaque (2022 – 2026 &amp; Open Source)</h2>
+        <span class="block-subtitle" id="sub-featured"></span>
+      </div>
+      <div class="cards-grid" id="grid-featured"></div>
+    </section>
+
+    <!-- Block 2: Corporate History (Equinix & SoftwareONE) -->
+    <section class="card section" id="block-history">
+      <div class="projects-block-header">
+        <h2 class="section-title" id="sec-history">Histórico Corporativo (2015 – 2021)</h2>
+        <span class="block-subtitle" id="sub-history"></span>
+      </div>
+      <div class="cards-grid" id="grid-history"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p id="footer-location">Henrique Brisola Almeida Fogaça · Indaiatuba, SP</p>
+      <div class="footer-links">
+        <a id="footer-pdf" href="assets/Henrique-Brisola-CV-PT.pdf" download="Henrique-Brisola-CV-PT.pdf">PDF</a>
+        <span>·</span>
+        <a href="https://www.linkedin.com/in/henriquebrisola" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span>·</span>
+        <a href="https://github.com/henriquebrisola" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span>·</span>
+        <a href="mailto:henriquebrisola@gmail.com">henriquebrisola@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/core.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>
